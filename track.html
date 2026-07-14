@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex, follow">
+<title>Track Your Order | ULLEMAAA</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Track Your Order | ULLEMAAA™">
+<meta property="og:site_name" content="ULLEMAAA™">
+<meta name="description" content="Track your ULLEMAAA order status. Enter your Order ID or phone number to check delivery status.">
+<link rel="canonical" href="https://ullemaaa.in/track.html">
+<link rel="icon" href="/logo.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="dns-prefetch" href="https://www.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400&family=Jost:wght@300;400;500&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400&family=Jost:wght@300;400;500&display=optional" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="style.css">
+<style>
+.track-wrap{max-width:680px;margin:0 auto;padding:40px 20px 80px;}
+.track-hero{text-align:center;margin-bottom:40px;}
+.track-hero .eyebrow{display:block;margin-bottom:12px;}
+.track-hero h1{font-family:var(--display);font-size:clamp(32px,5vw,48px);color:var(--maroon-deep);margin-bottom:10px;}
+.track-hero p{color:var(--muted);font-size:15px;}
+.track-box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px;box-shadow:0 8px 32px rgba(54,61,22,.07);}
+.track-tabs{display:flex;gap:0;margin-bottom:28px;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.track-tab{flex:1;padding:12px;text-align:center;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;cursor:pointer;background:#fff;color:var(--muted);border:none;transition:.2s;font-family:var(--body);}
+.track-tab.active{background:var(--maroon);color:#fff;}
+.tfield{margin-bottom:18px;}
+.tfield label{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;font-weight:500;}
+.tfield input{width:100%;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;font-family:var(--body);font-size:15px;color:var(--text);outline:none;transition:.2s;background:#fff;}
+.tfield input:focus{border-color:var(--maroon);box-shadow:0 0 0 3px rgba(74,83,32,.08);}
+.track-btn{width:100%;padding:16px;background:var(--maroon);color:#fff;border:none;border-radius:12px;font-family:var(--body);font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;cursor:pointer;transition:.25s;margin-top:4px;}
+.track-btn:hover{background:var(--maroon-deep);}
+.track-btn:disabled{opacity:.6;cursor:not-allowed;}
+.result-box{margin-top:28px;display:none;}
+.result-box.show{display:block;}
+
+/* Order card */
+.order-card{border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:20px;}
+.order-card:last-child{margin-bottom:0;}
+.oc-head{background:var(--maroon-deep);color:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+.oc-id{font-size:13px;letter-spacing:.1em;opacity:.8;}
+.oc-date{font-size:12px;opacity:.7;}
+.oc-body{padding:20px;}
+.status-bar{display:flex;align-items:center;gap:0;margin-bottom:24px;position:relative;}
+.status-bar::before{content:'';position:absolute;top:16px;left:16px;right:16px;height:2px;background:var(--line);z-index:0;}
+.status-progress{position:absolute;top:16px;left:16px;height:2px;background:var(--maroon);z-index:1;transition:width .5s ease;}
+.step{flex:1;text-align:center;position:relative;z-index:2;}
+.step-dot{width:32px;height:32px;border-radius:50%;border:2px solid var(--line);background:#fff;margin:0 auto 8px;display:grid;place-items:center;font-size:14px;transition:.3s;}
+.step.done .step-dot{background:var(--maroon);border-color:var(--maroon);color:#fff;}
+.step.active .step-dot{background:var(--gold);border-color:var(--gold);color:#fff;box-shadow:0 0 0 4px rgba(122,140,46,.2);}
+.step-label{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500;}
+.step.done .step-label,.step.active .step-label{color:var(--text);}
+
+.oc-items{border-top:1px solid var(--line);padding-top:16px;margin-top:4px;}
+.oc-item{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px;}
+.oc-item:last-child{border-bottom:none;}
+.oc-item-name{color:var(--text);}
+.oc-item-name small{display:block;color:var(--muted);font-size:12px;}
+.oc-item-price{font-weight:500;color:var(--maroon-deep);}
+.oc-total{display:flex;justify-content:space-between;padding:14px 0 0;font-weight:600;font-size:15px;border-top:1px solid var(--line);margin-top:8px;}
+.oc-meta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px;}
+.oc-meta-item{background:var(--ivory);border-radius:10px;padding:12px;}
+.oc-meta-label{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:4px;}
+.oc-meta-val{font-size:13px;color:var(--text);font-weight:500;}
+.tracking-num{background:var(--cream);border:1px solid var(--line-gold);border-radius:10px;padding:14px 16px;margin-top:16px;display:none;}
+.tracking-num.show{display:block;}
+.tracking-num label{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:4px;}
+.tracking-num .tn-val{font-size:16px;font-weight:600;color:var(--maroon-deep);letter-spacing:.08em;}
+
+.empty-state{text-align:center;padding:40px 20px;}
+.empty-state .ei{font-size:48px;margin-bottom:16px;}
+.empty-state h3{font-family:var(--display);font-size:24px;color:var(--maroon-deep);margin-bottom:8px;}
+.empty-state p{color:var(--muted);font-size:14px;line-height:1.7;margin-bottom:20px;}
+
+.wa-btn{display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff;padding:12px 24px;border-radius:28px;text-decoration:none;font-size:13px;font-weight:500;letter-spacing:.06em;margin-top:8px;}
+.wa-btn:hover{background:#1ebe5d;}
+
+.error-msg{background:#fff3f3;border:1px solid rgba(192,57,43,.2);border-radius:10px;padding:14px 16px;color:#c0392b;font-size:14px;margin-top:16px;display:none;}
+.error-msg.show{display:block;}
+
+@media(max-width:480px){
+  .track-box{padding:20px 16px;}
+  .oc-meta{grid-template-columns:1fr;}
+  .status-bar{gap:0;}
+  .step-label{font-size:9px;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ullemaaa.in/#organization",
+  "name": "ULLEMAAA™",
+  "url": "https://ullemaaa.in",
+  "taxID": "09BQDPH3715F1Z3",
+  "identifier": [
+    {"@type": "PropertyValue", "name": "GSTIN", "value": "09BQDPH3715F1Z3"},
+    {"@type": "PropertyValue", "name": "Udyam", "value": "UDYAM-UP-15-0121799"}
+  ]
+}
+</script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<main id="main-content" style="display:contents">
+<div class="announce"><div class="track"><span>✦ 100% Authentic Attar</span><span>✦ Cash On Delivery Available</span><span>✦ Free Shipping Above ₹999</span><span>✦ 100% Authentic Attar</span><span>✦ Cash On Delivery Available</span><span>✦ Free Shipping Above ₹999</span></div></div>
+<header id="hdr">
+  <div class="wrap topbar">
+    <div class="menu-left">
+      <button class="ic burger" aria-label="Menu" onclick="openDrawer('mnav')"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+    <a href="index.html" class="brand"><img loading="lazy" decoding="async" src="logo.webp" alt="ULLEMAAA™"><span class="bt">ULLEMAAA<small>LUXURY ATTAR</small></span></a>
+    <div class="icons">
+      <a class="ic" href="account.html" title="Account" aria-label="My account"><svg width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10.5" cy="6" r="4"/><path d="M2.5 20c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></a>
+      <button class="ic" title="Cart" aria-label="View your shopping cart" onclick="renderCartDrawer();openDrawer('cartDrawer')"><svg width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5h2l2 12h10l2-9H6"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><span class="count" data-cart-count style="display:none">0</span></button>
+    </div>
+  </div>
+  <nav class="main"><ul>
+    <li><a href="shop.html?cat=Attar">Attar</a></li>
+    <li><a href="shop.html?cat=Perfume Spray">Perfume Spray</a></li>
+    <li><a href="shop.html?cat=Combo Sets">Combo Sets</a></li>
+    <li><a href="about.html">About Us</a></li>
+  </ul></nav>
+</header>
+
+<section class="sec" style="padding-top:60px">
+  <div class="track-wrap">
+    <div class="track-hero">
+      <span class="eyebrow">ULLEMAAA</span>
+      <h1>Track Your Order</h1>
+      <p>Enter your Order ID or phone number to check your delivery status</p>
+    </div>
+
+    <div class="track-box">
+      <div class="track-tabs">
+        <button class="track-tab active" onclick="switchTab('orderid',this)">Order ID</button>
+        <button class="track-tab" onclick="switchTab('phone',this)">Phone Number</button>
+      </div>
+
+      <!-- Order ID tab -->
+      <div id="tab-orderid">
+        <div class="tfield">
+          <label>Your Order ID</label>
+          <input type="text" id="inputOrderId" placeholder="e.g. ULE12345678" autocomplete="off" style="text-transform:uppercase" oninput="this.value=this.value.toUpperCase()" onkeydown="if(event.key==='Enter')trackOrder()">
+        </div>
+        <p style="font-size:12px;color:var(--muted);margin-bottom:16px">Order ID aapko confirmation page pe mila hoga (ULE se shuru hota hai)</p>
+        <button class="track-btn" onclick="trackOrder()" id="trackBtn1">Track Order</button>
+      </div>
+
+      <!-- Phone tab -->
+      <div id="tab-phone" style="display:none">
+        <div class="tfield">
+          <label>Phone Number</label>
+          <input type="tel" id="inputPhone" placeholder="10-digit mobile number" autocomplete="tel" inputmode="numeric" maxlength="10" onkeydown="if(event.key==='Enter')trackByPhone()">
+        </div>
+        <p style="font-size:12px;color:var(--muted);margin-bottom:16px">Wahi number daalo jo aapne order ke time daala tha</p>
+        <button class="track-btn" onclick="trackByPhone()" id="trackBtn2">Find My Orders</button>
+      </div>
+
+      <div class="error-msg" id="errorMsg"></div>
+      <div class="result-box" id="resultBox"></div>
+    </div>
+
+    <!-- WhatsApp help -->
+    <div style="text-align:center;margin-top:32px;padding:24px;background:#fff;border-radius:16px;border:1px solid var(--line)">
+      <p style="color:var(--muted);font-size:14px;margin-bottom:12px">Need help? Contact us directly on WhatsApp</p>
+      <a href="https://wa.me/919457844815?text=Hi%20ULLEMAAA!%20I%20want%20to%20track%20my%20order." class="wa-btn" target="_blank" rel="noopener noreferrer" data-contact="body-wa-href">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 15.5 3.6 12a6.5 6.5 0 1 1 2.4 2.4z"/></svg>
+        <span data-contact="body-wa-label">WhatsApp: +91 94578 44815</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fgrid">
+    <div class="fcol">
+      <div class="flogo"><img loading="lazy" decoding="async" src="logo-base.webp" alt="ULLEMAAA™" onerror="this.src='logo.webp'"><b>ULLEMAAA™</b></div>
+      <p>Premium alcohol-free attars & perfumes.</p>
+      <p style="margin-top:12px" data-contact="footer-phone-email">+91 94578 44815<br>ullemaaa@gmail.com</p>
+    </div>
+    <div class="fcol"><h4>Shop</h4><ul><li><a href="shop.html?cat=Attar">Attar</a></li><li><a href="shop.html?cat=Combo Sets">Combo Sets</a></li><li><a href="shop.html">All Products</a></li></ul></div>
+    <div class="fcol"><h4>Help</h4><ul><li><a href="track.html">Track Order</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="policies.html#shipping">Shipping Policy</a></li><li><a href="policies.html#refund">Returns</a></li></ul></div>
+    <div class="fcol"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="account.html">My Account</a></li><li><a href="policies.html#privacy">Privacy Policy</a></li></ul></div>
+  </div>
+  <div class="fbar"><span>© 2026 ULLEMAAA™. All rights reserved.</span></div>
+</footer>
+
+<div class="overlay" id="overlay" onclick="closeDrawers()"></div>
+<aside class="drawer" id="cartDrawer">
+  <div class="dbody" id="cartBody"></div>
+  <div class="dfoot" id="cartFoot"></div>
+</aside>
+<aside class="drawer left mnav" id="mnav">
+  <div class="dhead"><h3>Menu</h3><button class="dclose" onclick="closeDrawers()" aria-label="Close menu">×</button></div>
+  <div class="dbody">
+    <a href="shop.html?cat=Attar">Attar</a>
+    <a href="shop.html?cat=Perfume Spray">Perfume Spray</a>
+    <a href="shop.html?cat=Combo Sets">Combo Sets</a>
+    <a href="shop.html">All Products</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+    <a href="track.html">Track Order</a>
+    <a href="account.html">My Account</a>
+  </div>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script src="site-config.js"></script>
+<script src="products.js"></script>
+<script src="app.js"></script>
+<script>
+(function(){
+  function loadFB(){var s=document.createElement('script');s.src='firebase.js';document.head.appendChild(s);}
+  window.addEventListener('load',function(){setTimeout(loadFB,300);});
+})();
+</script>
+
+<script>
+/* ═══════ TRACK ORDER PAGE ═══════ */
+
+const STATUS_STEPS = [
+  { key: 'pending_cod', label: 'Pending',    icon: '⏳' },
+  { key: 'confirmed',   label: 'Confirmed',  icon: '✓' },
+  { key: 'processing',  label: 'Processing', icon: '⟳' },
+  { key: 'shipped',     label: 'Shipped',    icon: '📦' },
+  { key: 'delivered',   label: 'Delivered',  icon: '🏠' }
+];
+
+function switchTab(tab, el){
+  document.querySelectorAll('.track-tab').forEach(t=>t.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('tab-orderid').style.display = tab==='orderid'?'block':'none';
+  document.getElementById('tab-phone').style.display   = tab==='phone'?'block':'none';
+  hideError(); clearResults();
+}
+
+function showError(msg){
+  const e = document.getElementById('errorMsg');
+  e.textContent = msg; e.classList.add('show');
+}
+function hideError(){ document.getElementById('errorMsg').classList.remove('show'); }
+function clearResults(){ const r=document.getElementById('resultBox'); r.innerHTML=''; r.classList.remove('show'); }
+function setLoading(btnId, loading){
+  const btn = document.getElementById(btnId);
+  btn.disabled = loading;
+  btn.textContent = loading ? 'Searching...' : (btnId==='trackBtn1'?'Track Order':'Find My Orders');
+}
+
+/* ── Order ID search ── */
+async function trackOrder(){
+  const raw = document.getElementById('inputOrderId').value.trim().toUpperCase();
+  if(!raw){ showError('Please enter your Order ID'); return; }
+  hideError(); clearResults(); setLoading('trackBtn1', true);
+
+  try {
+    // 1. Check localStorage first (same device)
+    const localOrders = JSON.parse(localStorage.getItem('ulle_orders')||'[]');
+    const localMatch = localOrders.find(o => o.id === raw);
+    if(localMatch){ renderOrders([localMatch]); setLoading('trackBtn1',false); return; }
+
+    // 2. Search Firebase
+    await waitForFirebase();
+    const db = firebase.apps[0].firestore();
+    const snap = await db.collection('orders').where('id','==',raw).get();
+    if(!snap.empty){
+      const orders = snap.docs.map(d=>({firebaseId:d.id,...d.data()}));
+      renderOrders(orders);
+    } else {
+      showError('No order found with ID "'+raw+'". Please check and try again.');
+    }
+  } catch(e){
+    // Firebase failed — check localStorage only
+    const localOrders = JSON.parse(localStorage.getItem('ulle_orders')||'[]');
+    const localMatch = localOrders.find(o => o.id === raw);
+    if(localMatch){ renderOrders([localMatch]); }
+    else { showError('Could not connect to server. Please try again or contact us on WhatsApp.'); }
+  }
+  setLoading('trackBtn1', false);
+}
+
+/* ── Phone number search ── */
+async function trackByPhone(){
+  const raw = document.getElementById('inputPhone').value.trim().replace(/\s/g,'');
+  if(!/^\d{10}$/.test(raw)){ showError('Please enter a valid 10-digit phone number'); return; }
+  hideError(); clearResults(); setLoading('trackBtn2', true);
+
+  try {
+    // 1. Check localStorage first
+    const localOrders = JSON.parse(localStorage.getItem('ulle_orders')||'[]');
+    const localMatch = localOrders.filter(o => o.customer && (o.customer.phone||'').replace(/\D/g,'').endsWith(raw));
+    if(localMatch.length){ renderOrders(localMatch); setLoading('trackBtn2',false); return; }
+
+    // 2. Search Firebase
+    await waitForFirebase();
+    const db = firebase.apps[0].firestore();
+    const snap = await db.collection('orders').where('customer.phone','==',raw).get();
+    if(!snap.empty){
+      const orders = snap.docs.map(d=>({firebaseId:d.id,...d.data()}))
+        .sort((a,b)=>new Date(b.date||0)-new Date(a.date||0));
+      renderOrders(orders);
+    } else {
+      // Try with 91 prefix
+      const snap2 = await db.collection('orders').where('customer.phone','==','91'+raw).get();
+      if(!snap2.empty){
+        renderOrders(snap2.docs.map(d=>({firebaseId:d.id,...d.data()})));
+      } else {
+        showError('No orders found for this phone number. Please contact us on WhatsApp.');
+      }
+    }
+  } catch(e){
+    const localOrders = JSON.parse(localStorage.getItem('ulle_orders')||'[]');
+    const localMatch = localOrders.filter(o => o.customer && (o.customer.phone||'').replace(/\D/g,'').endsWith(raw));
+    if(localMatch.length){ renderOrders(localMatch); }
+    else { showError('Could not connect. Please contact us on WhatsApp.'); }
+  }
+  setLoading('trackBtn2', false);
+}
+
+/* ── Render order cards ── */
+function renderOrders(orders){
+  const box = document.getElementById('resultBox');
+  if(!orders.length){ showError('No orders found.'); return; }
+
+  box.innerHTML = '<p style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:16px">'+orders.length+' order'+(orders.length>1?'s':'')+' found</p>';
+
+  orders.forEach(order => {
+    const statusIdx = STATUS_STEPS.findIndex(s=>s.key===(order.status||'confirmed'));
+    const curIdx = statusIdx === -1 ? 0 : statusIdx;
+    const progressW = curIdx === 0 ? 0 : Math.round((curIdx / (STATUS_STEPS.length-1)) * 100);
+    const date = order.date ? new Date(order.date).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'}) : '—';
+    const payLabel = order.pay==='cod' ? 'Cash on Delivery' : 'Online Payment';
+    const inr = n => '₹'+Number(n||0).toLocaleString('en-IN');
+
+    const stepsHTML = STATUS_STEPS.map((s,i)=>{
+      const cls = i < curIdx ? 'done' : i===curIdx ? 'active' : '';
+      return `<div class="step ${cls}">
+        <div class="step-dot">${cls==='done'?'✓':s.icon}</div>
+        <div class="step-label">${s.label}</div>
+      </div>`;
+    }).join('');
+
+    const itemsHTML = (order.items||[]).map(it=>`
+      <div class="oc-item">
+        <div class="oc-item-name">${it.name}<small>${it.size} × ${it.qty}</small></div>
+        <div class="oc-item-price">${inr(it.price*it.qty)}</div>
+      </div>`).join('');
+
+    const trackingHTML = order.trackingNumber
+      ? `<div class="tracking-num show"><label>Tracking Number</label><div class="tn-val">${order.trackingNumber}</div></div>` : '';
+
+    const card = `
+    <div class="order-card">
+      <div class="oc-head">
+        <div>
+          <div class="oc-id">Order ID: <b>${order.id}</b></div>
+          <div class="oc-date">${date}</div>
+        </div>
+        <div style="background:rgba(255,255,255,.15);padding:6px 14px;border-radius:20px;font-size:12px;letter-spacing:.08em;text-transform:uppercase">
+          ${(order.status||'confirmed').replace(/_/g,' ')}
+        </div>
+      </div>
+      <div class="oc-body">
+        <!-- Status bar -->
+        <div class="status-bar">
+          <div class="status-progress" style="width:${progressW}%"></div>
+          ${stepsHTML}
+        </div>
+        ${trackingHTML}
+        <!-- Items -->
+        <div class="oc-items">${itemsHTML}</div>
+        <div class="oc-total"><span>Total Paid</span><span>${inr(order.total)}</span></div>
+        <!-- Meta -->
+        <div class="oc-meta">
+          <div class="oc-meta-item"><div class="oc-meta-label">Payment</div><div class="oc-meta-val">${payLabel}</div></div>
+          <div class="oc-meta-item"><div class="oc-meta-label">Shipping</div><div class="oc-meta-val">${(order.shipping||0)===0?'FREE':inr(order.shipping)}</div></div>
+          <div class="oc-meta-item"><div class="oc-meta-label">Name</div><div class="oc-meta-val">${(order.customer&&order.customer.fname?order.customer.fname+' '+(order.customer.lname||''):'—')}</div></div>
+          <div class="oc-meta-item"><div class="oc-meta-label">City</div><div class="oc-meta-val">${order.customer&&order.customer.city?order.customer.city:'—'}</div></div>
+        </div>
+        <!-- WhatsApp CTA -->
+        <a href="https://wa.me/${window.WHATSAPP||'919457844815'}?text=${encodeURIComponent('Hi ULLEMAAA! I want to track my order '+order.id)}" target="_blank" rel="noopener noreferrer" class="wa-btn" style="margin-top:16px;font-size:12px">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14.5 3 11a5.5 5.5 0 1 1 2 2z"/></svg>
+          Ask on WhatsApp
+        </a>
+      </div>
+    </div>`;
+    box.innerHTML += card;
+  });
+
+  box.classList.add('show');
+  box.scrollIntoView({behavior:'smooth', block:'nearest'});
+}
+
+/* ── Wait for Firebase ── */
+function waitForFirebase(){
+  return new Promise((resolve,reject)=>{
+    let tries=0;
+    const check=()=>{
+      if(window.firebase&&firebase.apps&&firebase.apps.length){ resolve(); return; }
+      if(++tries>20){ reject(new Error('Firebase timeout')); return; }
+      setTimeout(check,300);
+    };
+    check();
+  });
+}
+
+/* ── Auto-fill from URL ?id= ── */
+(function(){
+  const params = new URLSearchParams(location.search);
+  const id = params.get('id');
+  if(id){
+    document.getElementById('inputOrderId').value = id.toUpperCase();
+    setTimeout(trackOrder, 800);
+  }
+})();
+</script>
+</main>
+<script>if('serviceWorker' in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});</script>
+</body>
+</html>

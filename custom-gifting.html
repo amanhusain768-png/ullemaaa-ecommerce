@@ -1,0 +1,1623 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3GRSVGVLNZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3GRSVGVLNZ');
+</script>
+<!-- Meta Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1044668734762269');
+  fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1044668734762269&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<meta charset="UTF-8">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Custom Gifting Suite — ULLEMAAA | Personalised Attar Cards for Nikah & Walima</title>
+<meta name="description" content="Create personalised attar gift cards for Nikah, Walima & celebrations. Choose your fragrance, card size and custom message. Premium gifting by ULLEMAAA.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ullemaaa.in/custom-gifting.html">
+<link rel="icon" href="/logo.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="dns-prefetch" href="https://www.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400&family=Jost:wght@300;400;500&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400&family=Jost:wght@300;400;500&display=optional" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* ═══════════════════════════════════════════════
+   CUSTOM GIFTING SUITE — Page-specific styles
+   ═══════════════════════════════════════════════ */
+
+/* ── Hero Banner ── */
+.gift-hero{
+  position:relative;
+  min-height:72vh;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;
+  overflow:hidden;
+  background:var(--black);
+  color:var(--ivory);
+}
+.gift-hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:url("/banners/customise-gift.webp");
+  background-size:cover;background-position:center;
+  opacity:.38;z-index:0;pointer-events:none;
+}
+.gift-hero .gift-hero-inner,.gift-hero .glow{ z-index:2 !important; }
+.gift-hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity:.04;pointer-events:none;
+}
+.gift-hero .glow{
+  position:absolute;width:600px;height:600px;border-radius:50%;
+  background:radial-gradient(circle,rgba(122,140,46,.18) 0%,transparent 65%);
+  top:-150px;left:50%;transform:translateX(-50%);pointer-events:none;
+}
+.gift-hero-inner{position:relative;z-index:2;padding:80px 20px 60px;}
+.gift-hero-inner .eyebrow{color:var(--gold-soft);margin-bottom:14px;display:block}
+.gift-hero-inner h1{
+  font-size:clamp(38px,6vw,68px);
+  margin:0 0 18px;
+  background:linear-gradient(135deg,var(--ivory) 0%,var(--gold-soft) 60%,var(--ivory) 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  font-weight:700;
+}
+.gift-hero-inner p{
+  font-size:16px;color:rgba(247,248,240,.72);
+  max-width:520px;margin:0 auto 32px;line-height:1.75;
+}
+.gift-hero-crumb{
+  font-size:11px;letter-spacing:.12em;color:rgba(247,248,240,.5);
+  margin-bottom:22px;
+}
+.gift-hero-crumb a{color:var(--gold-soft);transition:.2s}
+.gift-hero-crumb a:hover{color:#fff}
+.gift-hero-crumb span{margin:0 8px;opacity:.4}
+
+/* ── Trust Strip — white, matching index page ── */
+.gift-trust{
+  background:var(--ivory);
+  border-top:1px solid rgba(74,83,32,.1);
+  border-bottom:1px solid rgba(74,83,32,.1);
+}
+.gift-trust-inner{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  max-width:1000px;margin:0 auto;padding:24px 24px;gap:8px;
+}
+.gt-item{
+  display:flex;align-items:center;justify-content:center;gap:12px;
+  font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;
+  font-weight:600;color:var(--maroon-deep);
+}
+.gt-item svg{color:var(--gold);flex-shrink:0;opacity:.9}
+@media(max-width:600px){.gift-trust-inner{grid-template-columns:1fr 1fr;gap:16px;padding:18px 16px}}
+
+/* ── Gallery ── */
+.gift-gallery{padding:80px 0;background:var(--ivory)}
+@media(max-width:768px){
+  .gift-gallery .wrap{padding:0;overflow:hidden}
+  #videoGalleryGrid{padding:0 16px}
+  .reel-wrap{padding-left:16px;padding-right:16px}
+}
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:18px;margin-top:40px;
+}
+.gal-card{
+  position:relative;border-radius:16px;overflow:hidden;
+  aspect-ratio:4/5;background:var(--maroon-deep);
+  cursor:pointer;group:true;
+}
+.gal-card img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .6s cubic-bezier(.25,.8,.25,1);
+  display:block;
+}
+.gal-card:hover img{transform:scale(1.07)}
+.gal-card .gal-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 40%,rgba(26,30,21,.88) 100%);
+  opacity:0;transition:.35s;display:flex;align-items:flex-end;padding:20px;
+}
+.gal-card:hover .gal-overlay{opacity:1}
+.gal-card .gal-caption{color:var(--ivory);font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+.gal-placeholder{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:12px;color:rgba(74,83,32,.4);
+  background:linear-gradient(135deg,#eef3da,#f0f4e4);
+  aspect-ratio:4/5;border-radius:16px;border:2px dashed rgba(74,83,32,.15);
+  font-size:13px;letter-spacing:.08em;text-transform:uppercase;
+}
+/* Lightbox */
+.lightbox{
+  position:fixed;inset:0;background:rgba(20,23,14,.95);
+  z-index:500;display:flex;align-items:center;justify-content:center;
+  opacity:0;visibility:hidden;transition:.3s;
+}
+.lightbox.open{opacity:1;visibility:visible}
+.lightbox img{
+  max-width:90vw;max-height:88vh;object-fit:contain;
+  border-radius:12px;box-shadow:0 40px 80px rgba(0,0,0,.6);
+}
+.lb-close{
+  position:absolute;top:20px;right:24px;
+  background:rgba(255,255,255,.12);border:none;color:#fff;
+  width:40px;height:40px;border-radius:50%;font-size:20px;
+  cursor:pointer;display:grid;place-items:center;
+  transition:.2s;backdrop-filter:blur(4px);
+}
+.lb-close:hover{background:rgba(255,255,255,.25)}
+.lb-prev,.lb-next{
+  position:absolute;top:50%;transform:translateY(-50%);
+  background:rgba(255,255,255,.1);border:none;color:#fff;
+  width:48px;height:48px;border-radius:50%;font-size:22px;
+  cursor:pointer;display:grid;place-items:center;transition:.2s;
+  backdrop-filter:blur(4px);
+}
+.lb-prev{left:20px}.lb-next{right:20px}
+.lb-prev:hover,.lb-next:hover{background:rgba(255,255,255,.25)}
+
+/* ── Configurator ── */
+.gift-config{
+  padding:80px 0;
+  background:linear-gradient(180deg,#f0f4e4 0%,var(--ivory) 100%);
+}
+.config-wrap{
+  display:grid;grid-template-columns:1fr 420px;
+  gap:40px;align-items:start;
+  max-width:1100px;margin:0 auto;padding:0 24px;
+}
+/* Form Panel */
+.cfg-panel{
+  background:#fff;
+  border:1px solid rgba(74,83,32,.12);
+  border-radius:22px;
+  overflow:hidden;
+  box-shadow:0 24px 60px rgba(54,61,22,.1);
+}
+.cfg-panel-head{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--maroon) 0%,var(--maroon-deep) 45%,var(--black) 100%);
+  padding:28px 32px;
+  color:var(--ivory);
+  border-bottom:1px solid rgba(122,140,46,.45);
+}
+.cfg-panel-head::before{
+  content:"";position:absolute;top:-60px;right:-60px;width:180px;height:180px;border-radius:50%;
+  background:radial-gradient(circle,rgba(122,140,46,.35) 0%,transparent 70%);
+  pointer-events:none;
+}
+.cfg-panel-head::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--gold-soft) 50%,transparent);
+}
+.cfg-panel-head h3{font-size:23px;font-weight:600;margin-bottom:5px;position:relative;letter-spacing:.01em}
+.cfg-panel-head p{font-size:12.5px;color:rgba(247,248,240,.65);letter-spacing:.05em;position:relative}
+.cfg-body{padding:34px}
+.cfg-field{margin-bottom:26px}
+.cfg-field label{
+  display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--maroon);font-weight:600;margin-bottom:10px;
+}
+/* Radio group for card size */
+.radio-group{display:flex;gap:12px;flex-wrap:wrap}
+.radio-opt{flex:1;min-width:100px}
+.radio-opt input[type="radio"]{display:none}
+.radio-opt label{
+  position:relative;overflow:hidden;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:6px;padding:18px 12px;border:2px solid rgba(74,83,32,.15);
+  border-radius:12px;cursor:pointer;transition:.3s;text-align:center;
+  background:#fafbf5;
+}
+.radio-opt label::before{
+  content:"";position:absolute;top:0;right:0;width:0;height:0;
+  border-style:solid;border-width:0 18px 18px 0;
+  border-color:transparent rgba(74,83,32,.1) transparent transparent;
+  transition:.3s;
+}
+.radio-opt label span.size-label{font-size:20px;font-family:var(--display);font-weight:700;color:var(--maroon-deep);transition:.25s}
+.radio-opt label span.size-sub{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+.radio-opt label::after{
+  content:"";position:absolute;left:50%;bottom:0;width:0;height:2px;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent);
+  transform:translateX(-50%);transition:width .3s;
+}
+.radio-opt label:hover{border-color:rgba(122,140,46,.35)}
+.radio-opt input[type="radio"]:checked + label{
+  border-color:var(--gold);background:rgba(122,140,46,.06);
+  box-shadow:0 0 0 3px rgba(122,140,46,.14),0 8px 20px rgba(122,140,46,.15);
+}
+.radio-opt input[type="radio"]:checked + label::before{border-color:transparent var(--gold) transparent transparent}
+.radio-opt input[type="radio"]:checked + label::after{width:70%}
+.radio-opt input[type="radio"]:checked + label .size-label{color:var(--gold)}
+
+/* Select & Textarea */
+.cfg-field select,.cfg-field textarea,.cfg-field input[type="number"]{
+  width:100%;padding:14px 16px;
+  border:1.5px solid rgba(74,83,32,.15);border-radius:10px;
+  font-family:var(--body);font-size:14px;color:var(--text);
+  background:#fff;outline:none;transition:border-color .25s,box-shadow .25s,transform .15s;
+  appearance:none;-webkit-appearance:none;
+}
+.cfg-field select{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%237a8c2e' stroke-width='2.2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 16px center;
+  padding-right:42px;padding-top:15px;padding-bottom:15px;cursor:pointer;
+}
+.cfg-field select:hover,.cfg-field textarea:hover,.cfg-field input[type="number"]:hover{border-color:rgba(122,140,46,.4)}
+.cfg-field select:focus,.cfg-field textarea:focus,.cfg-field input[type="number"]:focus{
+  border-color:var(--gold);box-shadow:0 0 0 4px rgba(122,140,46,.15);
+}
+.cfg-field textarea{
+  resize:vertical;min-height:110px;line-height:1.7;font-family:var(--display);font-size:15px;font-style:italic;
+  border-left:3px solid var(--gold);border-radius:4px 10px 10px 4px;
+}
+.cfg-field textarea::placeholder{color:rgba(74,83,32,.4);font-style:italic}
+.cfg-field input[type="number"]::-webkit-inner-spin-button,
+.cfg-field input[type="number"]::-webkit-outer-spin-button{
+  -webkit-appearance:none;margin:0;
+}
+.cfg-field .hint{font-size:11.5px;color:var(--muted);margin-top:7px;display:flex;align-items:center;gap:5px}
+/* MOQ tag */
+.moq-tag{
+  display:inline-flex;align-items:center;gap:6px;
+  background:linear-gradient(135deg,rgba(122,140,46,.14),rgba(122,140,46,.06));
+  border:1px solid rgba(122,140,46,.28);
+  color:var(--gold);border-radius:99px;padding:6px 14px 6px 10px;
+  font-size:11px;letter-spacing:.1em;font-weight:700;text-transform:uppercase;
+  margin-top:8px;box-shadow:0 3px 10px rgba(122,140,46,.15);
+}
+
+/* WhatsApp CTA */
+.cta-row{display:flex;gap:10px;margin-top:4px}
+.btn-atc{
+  flex:1.6;display:flex;align-items:center;justify-content:center;gap:11px;
+  padding:17px 20px;background:linear-gradient(135deg,var(--maroon),var(--maroon-deep));
+  color:var(--ivory);border:1px solid rgba(122,140,46,.4);border-radius:12px;
+  font-family:var(--body);font-size:13px;letter-spacing:.12em;
+  text-transform:uppercase;font-weight:600;cursor:pointer;transition:.3s;
+  box-shadow:0 8px 24px rgba(54,61,22,.28);
+}
+.btn-atc:hover{transform:translateY(-3px);background:linear-gradient(135deg,var(--maroon-deep),var(--black));box-shadow:0 16px 36px rgba(54,61,22,.4);gap:13px}
+.btn-atc:disabled{opacity:.55;cursor:not-allowed;transform:none}
+.btn-wa{
+  flex:1;display:flex;align-items:center;justify-content:center;gap:8px;
+  padding:17px 14px;background:linear-gradient(135deg,#25d366,#128c7e);
+  color:#fff;border:none;border-radius:12px;
+  font-family:var(--body);font-size:12px;letter-spacing:.1em;
+  text-transform:uppercase;font-weight:600;cursor:pointer;transition:.3s;
+  box-shadow:0 6px 18px rgba(37,211,102,.25);
+}
+.btn-wa:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(37,211,102,.4);gap:10px}
+/* Video Reel Gallery — portrait 9:16 horizontal scroll */
+.reel-wrap{
+  overflow-x:auto;overflow-y:hidden;
+  display:flex;gap:16px;
+  padding:40px 0 20px;
+  scrollbar-width:thin;scrollbar-color:rgba(122,140,46,.3) transparent;
+  scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;
+}
+.reel-wrap::-webkit-scrollbar{height:4px}
+.reel-wrap::-webkit-scrollbar-track{background:transparent}
+.reel-wrap::-webkit-scrollbar-thumb{background:rgba(122,140,46,.25);border-radius:99px}
+.reel-card{
+  flex:0 0 220px;height:390px;
+  border-radius:20px;overflow:hidden;
+  background:#1a1e15;position:relative;
+  scroll-snap-align:start;
+  box-shadow:0 16px 48px rgba(0,0,0,.22);
+  transition:transform .3s;cursor:pointer;
+}
+.reel-card:hover{transform:scale(1.03)}
+.reel-card video,.reel-card iframe{
+  width:100%;height:100%;object-fit:cover;display:block;border:none;
+}
+.reel-card .reel-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(0deg,rgba(26,30,21,.82) 0%,transparent 45%);
+  pointer-events:none;
+}
+.reel-card .reel-play{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:52px;height:52px;background:rgba(255,255,255,.18);
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  backdrop-filter:blur(4px);opacity:0;transition:.25s;pointer-events:none;
+}
+.reel-card:hover .reel-play{opacity:1}
+.reel-card .reel-cap{
+  position:absolute;bottom:14px;left:14px;right:14px;
+  color:rgba(247,248,240,.88);font-size:12px;letter-spacing:.06em;
+  line-height:1.5;
+}
+.reel-card .reel-type{
+  position:absolute;top:12px;right:12px;
+  background:rgba(0,0,0,.55);color:#fff;
+  font-size:9px;letter-spacing:.1em;text-transform:uppercase;
+  padding:3px 8px;border-radius:20px;backdrop-filter:blur(4px);
+}
+.reel-empty{
+  text-align:center;padding:60px 20px;color:var(--muted);
+  font-size:14px;width:100%;
+}
+@media(max-width:768px){
+  .reel-card{flex:0 0 180px;height:320px}
+}
+
+/* Summary panel */
+.cfg-summary{position:sticky;top:100px}
+.summary-card{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,var(--maroon) 0%,var(--maroon-deep) 40%,var(--black) 100%);
+  color:var(--ivory);
+  border-radius:20px;
+  border:1px solid rgba(122,140,46,.35);
+  box-shadow:0 24px 60px rgba(54,61,22,.25);
+}
+.summary-card::before{
+  content:"";position:absolute;top:-70px;left:-50px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,rgba(122,140,46,.28) 0%,transparent 70%);
+  pointer-events:none;
+}
+.summary-head{
+  position:relative;
+  padding:26px 28px;
+  border-bottom:1px solid rgba(247,248,240,.1);
+  background:rgba(0,0,0,.22);
+}
+.summary-head::after{
+  content:"";position:absolute;left:28px;right:28px;bottom:-1px;height:1px;
+  background:linear-gradient(90deg,transparent,var(--gold-soft) 50%,transparent);
+}
+.summary-head h4{font-size:19px;font-weight:600;font-family:var(--display);letter-spacing:.01em}
+.summary-head p{font-size:11.5px;color:rgba(247,248,240,.55);margin-top:4px;letter-spacing:.05em}
+.summary-body{padding:26px 28px;position:relative}
+.sum-line{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:11px 0;
+  font-size:13.5px;
+}
+.sum-line:not(:last-child){
+  background:linear-gradient(90deg,transparent,rgba(247,248,240,.12) 15%,rgba(247,248,240,.12) 85%,transparent) bottom/100% 1px no-repeat;
+}
+.sum-line .label{color:rgba(247,248,240,.6);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.sum-line .val{font-weight:600;color:var(--ivory)}
+.sum-line.highlight .val{color:var(--gold-soft);font-size:16px;font-family:var(--display)}
+.sum-divider{height:1px;background:linear-gradient(90deg,transparent,rgba(247,248,240,.15) 50%,transparent);margin:10px 0}
+.sum-total-row{
+  position:relative;
+  display:flex;justify-content:space-between;align-items:baseline;
+  padding:20px 28px;background:rgba(0,0,0,.18);
+  border-top:1px solid rgba(122,140,46,.25);
+}
+.sum-total-label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(247,248,240,.5)}
+.sum-total-val{
+  font-family:var(--display);font-size:34px;font-weight:700;color:var(--gold-soft);
+  text-shadow:0 0 24px rgba(122,140,46,.55);
+  animation:totalGlow 3s ease-in-out infinite;
+}
+@keyframes totalGlow{
+  0%,100%{text-shadow:0 0 18px rgba(122,140,46,.4)}
+  50%{text-shadow:0 0 30px rgba(122,140,46,.7)}
+}
+.sum-note{padding:16px 28px;background:rgba(122,140,46,.1);font-size:12px;color:rgba(247,248,240,.55);border-top:1px solid rgba(122,140,46,.12);line-height:1.75;position:relative}
+/* Loading skeleton */
+.gallery-skeleton{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:40px;
+}
+.skel-card{
+  aspect-ratio:4/5;border-radius:16px;
+  background:linear-gradient(90deg,#e8edd8 25%,#f0f4e4 50%,#e8edd8 75%);
+  background-size:200% 100%;
+  animation:shimmer 1.4s infinite;
+}
+@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+
+/* Why section */
+.gift-why{padding:70px 0;background:var(--black)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px}
+.why-card{
+  background:rgba(255,255,255,.04);border:1px solid rgba(122,140,46,.15);
+  border-radius:18px;padding:30px 26px;text-align:center;
+  transition:.3s;
+}
+.why-card:hover{background:rgba(122,140,46,.08);border-color:rgba(122,140,46,.3);transform:translateY(-4px)}
+.why-card .ico{
+  width:52px;height:52px;border-radius:12px;
+  background:rgba(122,140,46,.1);display:grid;place-items:center;
+  margin:0 auto 18px;color:var(--gold-soft);
+}
+.why-card h4{font-family:var(--display);font-size:20px;color:var(--ivory);margin-bottom:10px}
+.why-card p{font-size:13.5px;color:rgba(247,248,240,.55);line-height:1.75}
+
+/* Process steps */
+.gift-process{padding:70px 0;background:#f7f5ef}
+.process-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;position:relative}
+.process-steps::before{
+  content:"";position:absolute;top:36px;left:calc(12.5% + 20px);right:calc(12.5% + 20px);
+  height:1px;background:linear-gradient(90deg,transparent,rgba(74,83,32,.2),transparent);
+  pointer-events:none;
+}
+.step{text-align:center;padding:0 20px;position:relative}
+.step-num{
+  width:72px;height:72px;border-radius:50%;
+  background:var(--maroon);color:var(--ivory);
+  font-family:var(--display);font-size:26px;font-weight:700;
+  display:grid;place-items:center;margin:0 auto 18px;
+  box-shadow:0 8px 24px rgba(74,83,32,.2);
+  position:relative;z-index:1;
+}
+.step h4{font-size:16px;font-weight:600;color:var(--maroon-deep);margin-bottom:8px}
+.step p{font-size:13px;color:var(--muted);line-height:1.7}
+
+/* ── Responsive ── */
+@media(max-width:900px){
+  .config-wrap{grid-template-columns:1fr}
+  .cfg-summary{position:static}
+  .summary-card{margin-top:0}
+}
+@media(max-width:700px){
+  .gift-trust-inner{grid-template-columns:repeat(2,1fr);gap:16px}
+  .why-grid{grid-template-columns:1fr}
+  .process-steps{grid-template-columns:1fr 1fr;gap:28px 0}
+  .process-steps::before{display:none}
+  .gift-hero-inner h1{font-size:clamp(32px,8vw,48px)}
+}
+@media(max-width:480px){
+  .gift-trust-inner{grid-template-columns:1fr 1fr}
+  .process-steps{grid-template-columns:1fr}
+  .cfg-panel-head{padding:20px 22px}
+  .cfg-body{padding:20px}
+  .radio-opt label{padding:14px 8px}
+}
+
+/* ── Video Reel Gallery ── */
+.reel-wrap{overflow-x:auto;overflow-y:hidden;display:flex;gap:20px;padding:24px 4px 28px;
+  scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;scrollbar-color:rgba(122,140,46,.25) transparent}
+.reel-wrap::-webkit-scrollbar{height:4px}
+.reel-wrap::-webkit-scrollbar-thumb{background:rgba(122,140,46,.25);border-radius:99px}
+.reel-wrap{padding-bottom:20px}
+.reel-card{
+  flex:0 0 340px;height:680px;border-radius:24px;overflow:hidden;
+  background:#1a1e15;position:relative;scroll-snap-align:start;
+  box-shadow:0 20px 60px rgba(0,0,0,.3);cursor:pointer;
+  transition:transform .3s,box-shadow .3s;
+}
+.reel-card:hover{transform:translateY(-6px);box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.reel-card video,.reel-card iframe{width:100%;height:100%;object-fit:cover;display:block;border:none}
+.reel-card .reel-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(0deg,rgba(26,30,21,.88) 0%,transparent 50%);
+  pointer-events:none;
+}
+/* Play button — always visible, subtle */
+.reel-card .reel-play{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:56px;height:56px;background:rgba(255,255,255,.2);
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  backdrop-filter:blur(6px);transition:.3s;pointer-events:none;
+  box-shadow:0 4px 20px rgba(0,0,0,.3);
+}
+.reel-card:hover .reel-play{background:rgba(255,255,255,.35);transform:translate(-50%,-50%) scale(1.1)}
+.reel-card .reel-cap{
+  position:absolute;bottom:14px;left:16px;right:16px;
+  color:#fff;font-size:13px;line-height:1.5;
+  text-shadow:0 1px 4px rgba(0,0,0,.5);
+}
+.reel-card .reel-insta-badge{
+  position:absolute;top:12px;right:12px;
+  background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);
+  color:#fff;font-size:10px;padding:5px 10px;border-radius:20px;
+  display:flex;align-items:center;gap:5px;font-weight:600;
+  box-shadow:0 2px 8px rgba(0,0,0,.3);
+}
+.reel-empty{text-align:center;padding:60px 20px;color:var(--muted);font-size:14px;width:100%}
+/* Video lightbox modal */
+.vid-modal{
+  position:fixed;inset:0;background:rgba(10,12,8,.95);
+  z-index:600;display:flex;align-items:center;justify-content:center;
+  opacity:0;visibility:hidden;transition:.3s;
+}
+.vid-modal.open{opacity:1;visibility:visible}
+.vid-modal-inner{
+  position:relative;max-width:420px;width:90%;
+  max-height:90vh;display:flex;flex-direction:column;align-items:center;gap:14px;
+}
+.vid-modal-inner video{
+  width:100%;max-height:75vh;border-radius:18px;
+  object-fit:contain;background:#000;
+  box-shadow:0 30px 80px rgba(0,0,0,.6);
+}
+.vm-close{
+  position:absolute;top:-44px;right:0;
+  background:rgba(255,255,255,.15);border:none;color:#fff;
+  width:38px;height:38px;border-radius:50%;font-size:20px;
+  cursor:pointer;display:grid;place-items:center;
+  backdrop-filter:blur(4px);transition:.2s;
+}
+.vm-close:hover{background:rgba(255,255,255,.3)}
+.vm-insta-btn{
+  display:none;align-items:center;gap:8px;
+  background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);
+  color:#fff;padding:11px 22px;border-radius:24px;font-size:13px;
+  font-weight:600;letter-spacing:.06em;text-decoration:none;
+  box-shadow:0 4px 20px rgba(220,39,67,.35);transition:.3s;
+}
+.vm-insta-btn:hover{transform:scale(1.04);box-shadow:0 8px 28px rgba(220,39,67,.45)}
+@media(max-width:768px){
+  /* Show 2 cards side-by-side on mobile, rest scroll horizontally */
+  .reel-wrap{gap:12px;padding:16px 0 20px}
+  .reel-card{flex:0 0 calc(50vw - 20px);height:calc((50vw - 20px) * 1.78);max-height:75vh}
+  .reel-card .reel-play{width:44px;height:44px}
+  .reel-card .reel-cap{font-size:11px;bottom:10px;left:10px;right:10px}
+  .reel-card .reel-insta-badge{font-size:9px;padding:4px 8px;top:8px;right:8px}
+  .vid-modal-inner{width:95%;max-width:360px}
+}
+@media(max-width:400px){
+  .reel-card{flex:0 0 calc(50vw - 14px);height:calc((50vw - 14px) * 1.78)}
+}
+
+/* ── CTA Buttons ── */
+.cta-row{display:flex;gap:10px;margin-top:4px}
+.btn-atc{flex:1.6;display:flex;align-items:center;justify-content:center;gap:10px;
+  padding:16px 20px;background:var(--maroon-deep);color:var(--ivory);
+  border:none;border-radius:12px;font-family:var(--body);font-size:13px;
+  letter-spacing:.12em;text-transform:uppercase;font-weight:600;cursor:pointer;
+  transition:.3s;box-shadow:0 8px 24px rgba(54,61,22,.28)}
+.btn-atc:hover{transform:translateY(-2px);background:var(--maroon);
+  box-shadow:0 14px 32px rgba(54,61,22,.38)}
+.btn-wa{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;
+  padding:16px 14px;background:linear-gradient(135deg,#25d366,#128c7e);
+  color:#fff;border:none;border-radius:12px;font-family:var(--body);font-size:12px;
+  letter-spacing:.1em;text-transform:uppercase;font-weight:600;cursor:pointer;
+  transition:.3s;box-shadow:0 6px 18px rgba(37,211,102,.25)}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(37,211,102,.36)}
+@media(max-width:480px){
+  .cta-row{flex-direction:column}
+  .btn-atc,.btn-wa{flex:none;width:100%}
+}
+
+/* ── Combined Why + How Section ── */
+.gift-combined{padding:80px 0;background:linear-gradient(180deg,#1a1e15 0%,#1c2210 100%)}
+.combined-grid{display:grid;grid-template-columns:1fr 1fr;max-width:960px;margin:0 auto;gap:0}
+.cmb-why{padding:36px 40px 36px 0;border-right:1px solid rgba(122,140,46,.15);
+  border-bottom:1px solid rgba(122,140,46,.08)}
+.cmb-why:nth-child(5){border-bottom:none}
+.cmb-ico{width:48px;height:48px;border-radius:12px;background:rgba(122,140,46,.1);
+  border:1px solid rgba(122,140,46,.18);display:grid;place-items:center;
+  color:#c9a84c;margin-bottom:16px}
+.cmb-why h4{font-family:var(--display);font-size:20px;color:#f7f8f0;
+  margin-bottom:10px;font-weight:600}
+.cmb-why p{font-size:13.5px;color:rgba(247,248,240,.65);line-height:1.8}
+.cmb-step{padding:36px 0 36px 40px;border-bottom:1px solid rgba(122,140,46,.08)}
+.cmb-step:last-child{border-bottom:none}
+.cmb-step .step-no{font-size:44px;color:var(--gold-soft);
+  font-family:var(--display);font-weight:800;margin-bottom:8px;line-height:1}
+.cmb-step-line{width:32px;height:2px;background:linear-gradient(90deg,#7a8c2e,transparent);
+  margin-bottom:14px;border-radius:2px}
+.cmb-step h4{font-family:var(--display);font-size:20px;color:#f7f8f0;
+  margin-bottom:10px;font-weight:600}
+.cmb-step p{font-size:13.5px;color:rgba(247,248,240,.65);line-height:1.8}
+@media(max-width:700px){
+  .combined-grid{grid-template-columns:1fr}
+  .cmb-why{padding:28px 0;border-right:none;border-bottom:1px solid rgba(122,140,46,.12)}
+  .cmb-step{padding:28px 0}
+}
+
+/* ── Configurator Mobile ── */
+@media(max-width:600px){
+  .config-wrap{grid-template-columns:1fr;padding:0 16px;gap:20px}
+  .cfg-summary{position:static}
+  .cfg-panel{border-radius:16px}
+  .cfg-body{padding:18px}
+  .radio-group{gap:8px}
+  .radio-opt label{padding:12px 8px}
+  .radio-opt label span.size-label{font-size:17px}
+  .sum-total-val{font-size:24px}
+  .gift-config{padding:48px 0}
+}
+
+
+/* Combined section — force text visibility on dark bg */
+.combined-h2{
+  color:#f7f8f0 !important;
+  -webkit-text-fill-color:#f7f8f0 !important;
+  background:none !important;
+  -webkit-background-clip:unset !important;
+  background-clip:unset !important;
+  font-size:clamp(26px,3.5vw,44px);
+  font-weight:700;
+  margin:12px 0 16px;
+}
+.gift-combined .sec-head .eyebrow{color:#c9a84c !important}
+.gift-combined .sec-head .divider{opacity:.6}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:768px){
+  #pkgGrid{grid-template-columns:1fr !important}
+  #pkgGrid > div:nth-child(2){transform:none !important}
+  #floatWA{bottom:16px;right:16px;width:50px;height:50px}
+}
+</style>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ULLEMAAA™">
+<meta property="og:title" content="Custom Gifting | ULLEMAAA™ Premium Attar Gift Boxes India">
+<meta property="og:description" content="Create personalised luxury attar gift sets with ULLEMAAA™. Premium custom fragrance boxes for weddings, Eid, corporate gifting and special occasions.">
+<meta property="og:url" content="https://ullemaaa.in/custom-gifting.html">
+<meta property="og:image" content="https://ullemaaa.in/banners/Custom-Gifting.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Custom Gifting | ULLEMAAA™ Premium Attar Gift Boxes India">
+<meta name="twitter:description" content="Create personalised luxury attar gift sets with ULLEMAAA™.">
+<meta name="twitter:image" content="https://ullemaaa.in/banners/Custom-Gifting.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ullemaaa.in/#organization",
+  "name": "ULLEMAAA™",
+  "url": "https://ullemaaa.in",
+  "taxID": "09BQDPH3715F1Z3",
+  "identifier": [
+    {"@type": "PropertyValue", "name": "GSTIN", "value": "09BQDPH3715F1Z3"},
+    {"@type": "PropertyValue", "name": "Udyam", "value": "UDYAM-UP-15-0121799"}
+  ]
+}
+</script>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<main id="main-content" style="display:contents">
+
+<!-- ═══ ANNOUNCE BAR ═══ -->
+<div class="announce"><div class="track">
+  <span>✦ Minimum Order: 50 Units</span><span>✦ Personalised Cards for Nikah &amp; Walima</span>
+  <span>✦ Custom Fragrances Available</span><span>✦ Enquire on WhatsApp</span>
+  <span>✦ Minimum Order: 50 Units</span><span>✦ Personalised Cards for Nikah &amp; Walima</span>
+  <span>✦ Custom Fragrances Available</span><span>✦ Enquire on WhatsApp</span>
+</div></div>
+
+<!-- ═══ HEADER ═══ -->
+<header id="hdr">
+  <div class="wrap topbar">
+    <div class="menu-left">
+      <button class="ic burger" aria-label="Menu" onclick="openDrawer('mnav')">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <button class="ic" title="Search" aria-label="Search fragrances" onclick="openSearch()">
+        <svg width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="9" r="7"/><path d="m20 20-5-5"/></svg>
+      </button>
+    </div>
+    <a href="index.html" class="brand">
+      <img loading="lazy" decoding="async" src="logo.webp" alt="ULLEMAAA™" width="54" height="54">
+      <span class="bt">ULLEMAAA<small>LUXURY ATTAR</small></span>
+    </a>
+    <div class="icons">
+      <a class="ic" href="account.html" title="My account" aria-label="Go to my account">
+        <svg width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10.5" cy="6" r="4"/><path d="M2.5 20c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+      </a>
+      <a class="ic" href="wishlist.html" title="Wishlist" aria-label="View your wishlist">
+        <svg width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10.5 18.5 3.4 11.7C1.6 9.9 1.6 7 3.4 5.2c1.8-1.8 4.7-1.8 6.5 0l.6.6.6-.6c1.8-1.8 4.7-1.8 6.5 0 1.8 1.8 1.8 4.7 0 6.5z"/></svg>
+        <span class="count" data-wish-count style="display:none">0</span>
+      </a>
+      <button class="ic" title="Cart" aria-label="View your shopping cart" onclick="renderCartDrawer();openDrawer('cartDrawer')">
+        <svg width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5h2l2 12h10l2-9H6"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>
+        <span class="count" data-cart-count style="display:none">0</span>
+      </button>
+    </div>
+  </div>
+  <nav class="main"><ul>
+      <li><a href="shop.html?cat=Attar">Attar</a></li>
+      <li><a href="shop.html?cat=Perfume Spray">Perfume Spray <span class="tag">NEW</span></a></li>
+      <li><a href="shop.html?cat=Combo Sets">Combo Sets</a></li>
+      <li><a href="shop.html?cat=Bakhoor">Bakhoor</a></li>
+      <li><a href="custom-gifting.html" class="active">Custom Gifting</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul></nav>
+</header>
+
+<!-- ═══ HERO BANNER ═══ -->
+<section class="gift-hero">
+  <div class="glow"></div>
+  <div class="gift-hero-inner">
+    <div class="gift-hero-crumb"><a href="index.html">Home</a><span>›</span>Gifting</div>
+    <span class="eyebrow" id="giftEyebrow">Custom Gifting Suite</span>
+    <h1 id="giftTitle">The Gift of<br><em>Attar</em>, Reimagined</h1>
+    <p id="giftSubtitle">Bespoke attar cards crafted for your most cherished moments — Nikah, Walima, and celebrations that deserve something extraordinary.</p>
+    <a href="#configurator" class="btn gold"><span>Customise Your Gift</span></a>
+  </div>
+</section>
+
+<!-- ═══ TRUST STRIP ═══ -->
+<div class="gift-trust">
+  <div class="gift-trust-inner">
+    <div class="gt-item">
+      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 2l3 7h7l-6 4 2 7-6-4-6 4 2-7-6-4h7z"/></svg>
+      Premium Attar
+    </div>
+    <div class="gt-item">
+      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
+      Custom Cards
+    </div>
+    <div class="gt-item">
+      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20 7H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><path d="M16 3H8L6 7h12z"/></svg>
+      MOQ 50 Units
+    </div>
+    <div class="gt-item">
+      <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6A2 2 0 0 1 22 17z"/></svg>
+      WhatsApp Order
+    </div>
+  </div>
+</div>
+
+<!-- ═══ VIDEO GALLERY ═══ -->
+<section class="gift-gallery sec" id="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Our Work</span>
+      <h2>See Our Gifting Cards</h2>
+      <div class="divider"></div>
+      <p>Watch our crafted attar gift sets in action — each one personalised with love for life's most beautiful moments.</p>
+    </div>
+    <div id="videoGalleryGrid">
+      <div style="display:flex;justify-content:center;align-items:center;padding:60px 0;gap:12px;color:var(--muted);font-size:13px;letter-spacing:.06em">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="animation:spin 1.2s linear infinite"><path d="M21 12a9 9 0 1 1-18 0"/></svg>
+        Loading gallery…
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ GIFT PACKAGES ═══ -->
+<section style="padding:64px 0;background:#f7f5ef" id="giftPackages">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin-bottom:40px">
+      <span class="eyebrow">Ready-Made Packages</span>
+      <h2>Choose Your Package</h2>
+      <div class="divider"></div>
+      <p>Three tiers designed for every occasion and budget. All customised with your message.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px" id="pkgGrid">
+
+      <!-- Essential -->
+      <div style="background:#fff;border:1.5px solid rgba(74,83,32,.12);border-radius:20px;overflow:hidden;transition:.3s" onmouseover="this.style.transform='translateY(-6px)';this.style.boxShadow='0 20px 50px rgba(54,61,22,.12)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <div style="background:linear-gradient(135deg,#f0f4e4,#e8edd8);padding:26px 24px;border-bottom:1px solid rgba(74,83,32,.08)">
+          <div style="font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:6px">Essential</div>
+          <div style="font-family:var(--display);font-size:34px;font-weight:700;color:var(--maroon-deep)" id="pkgPrice0">₹60/unit</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:4px">Min. 50 units</div>
+        </div>
+        <div style="padding:24px">
+          <div style="font-size:14px;font-weight:600;color:#1a1208;margin-bottom:14px" id="pkgName0">5×5 Card + 1ml Attar</div>
+          <div style="display:flex;flex-direction:column;gap:9px;font-size:13px;color:var(--muted)" id="pkgItems0">
+            <div>✦ 5×5 custom printed card</div>
+            <div>✦ 1ml concentrated attar</div>
+            <div>✦ Your custom message</div>
+            <div>✦ All India delivery</div>
+          </div>
+          <div style="margin-top:16px;font-size:11px;background:rgba(74,83,32,.06);border-radius:8px;padding:9px 12px;color:var(--maroon);font-weight:600" id="pkgFor0">Best for: Nikah & Walima favours</div>
+          <button onclick="selectPackage(0)" style="margin-top:18px;width:100%;padding:13px;background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;border:none;border-radius:10px;font-family:var(--body);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            Enquire on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <!-- Premium (highlighted) -->
+      <div style="background:#fff;border:2px solid var(--gold);border-radius:20px;overflow:hidden;transform:scale(1.03);box-shadow:0 20px 50px rgba(122,140,46,.15);position:relative">
+        <div style="position:absolute;top:16px;right:16px;background:var(--maroon);color:#fff;font-size:9px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:5px 11px;border-radius:99px">Most Popular</div>
+        <div style="background:linear-gradient(135deg,var(--maroon),var(--maroon-deep));padding:26px 24px;border-bottom:1px solid rgba(122,140,46,.3)">
+          <div style="font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(247,248,240,.6);margin-bottom:6px">Premium</div>
+          <div style="font-family:var(--display);font-size:34px;font-weight:700;color:#c9a84c" id="pkgPrice1">₹100/unit</div>
+          <div style="font-size:12px;color:rgba(247,248,240,.55);margin-top:4px">Min. 50 units</div>
+        </div>
+        <div style="padding:24px">
+          <div style="font-size:14px;font-weight:600;color:#1a1208;margin-bottom:14px" id="pkgName1">7×5 Card + 2ml Attar</div>
+          <div style="display:flex;flex-direction:column;gap:9px;font-size:13px;color:var(--muted)" id="pkgItems1">
+            <div>✦ 7×5 premium printed card</div>
+            <div>✦ 2ml concentrated attar</div>
+            <div>✦ Arabic calligraphy option</div>
+            <div>✦ Your custom message</div>
+            <div>✦ All India delivery</div>
+          </div>
+          <div style="margin-top:16px;font-size:11px;background:rgba(74,83,32,.06);border-radius:8px;padding:9px 12px;color:var(--maroon);font-weight:600" id="pkgFor1">Best for: Wedding, Eid & Corporate</div>
+          <button onclick="selectPackage(1)" style="margin-top:18px;width:100%;padding:13px;background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;border:none;border-radius:10px;font-family:var(--body);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            Enquire on WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <!-- Grand -->
+      <div style="background:#fff;border:1.5px solid rgba(74,83,32,.12);border-radius:20px;overflow:hidden;transition:.3s" onmouseover="this.style.transform='translateY(-6px)';this.style.boxShadow='0 20px 50px rgba(54,61,22,.12)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <div style="background:linear-gradient(135deg,#1a1208,#2d1f0a);padding:26px 24px;border-bottom:1px solid rgba(184,134,11,.2)">
+          <div style="font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(247,248,240,.5);margin-bottom:6px">Grand</div>
+          <div style="font-family:var(--display);font-size:34px;font-weight:700;color:#c9a84c" id="pkgPrice2">₹140/unit</div>
+          <div style="font-size:12px;color:rgba(247,248,240,.4);margin-top:4px">Min. 50 units</div>
+        </div>
+        <div style="padding:24px">
+          <div style="font-size:14px;font-weight:600;color:#1a1208;margin-bottom:14px" id="pkgName2">7×5 Card + 3ml Attar</div>
+          <div style="display:flex;flex-direction:column;gap:9px;font-size:13px;color:var(--muted)" id="pkgItems2">
+            <div>✦ 7×5 luxury card design</div>
+            <div>✦ 3ml long-lasting attar</div>
+            <div>✦ Premium packaging</div>
+            <div>✦ Arabic calligraphy</div>
+            <div>✦ Priority delivery</div>
+          </div>
+          <div style="margin-top:16px;font-size:11px;background:rgba(74,83,32,.06);border-radius:8px;padding:9px 12px;color:var(--maroon);font-weight:600" id="pkgFor2">Best for: High-end events & Corporate</div>
+          <button onclick="selectPackage(2)" style="margin-top:18px;width:100%;padding:13px;background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;border:none;border-radius:10px;font-family:var(--body);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            Enquire on WhatsApp
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Small orders redirect -->
+    <div style="margin-top:28px;background:#fff;border:1px solid rgba(74,83,32,.12);border-radius:14px;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px">
+      <div>
+        <div style="font-size:13px;font-weight:600;color:#1a1208">Need less than 50 units?</div>
+        <div style="font-size:12px;color:var(--muted);margin-top:3px">Our ready-made gift combo sets are perfect for individual gifting</div>
+      </div>
+      <a href="shop.html?cat=Combo+Sets" style="padding:11px 22px;background:var(--maroon);color:#fff;border-radius:9px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;white-space:nowrap">Shop Gift Sets →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONFIGURATOR ═══ -->
+<section class="gift-config" id="configurator">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin-bottom:40px">
+      <span class="eyebrow">Customise</span>
+      <h2>Build Your Gift Set</h2>
+      <div class="divider"></div>
+      <p>Select your preferences below and enquire directly on WhatsApp. Our team will confirm pricing and availability.</p>
+    </div>
+  </div>
+  <div class="config-wrap">
+    <!-- Form Panel -->
+    <div class="cfg-panel">
+      <div class="cfg-panel-head">
+        <h3>Gift Configuration</h3>
+        <p>All fields required • MOQ: 50 units</p>
+      </div>
+      <div class="cfg-body">
+
+        <!-- Card Size -->
+        <div class="cfg-field">
+          <label>Card Size</label>
+          <div class="radio-group">
+            <div class="radio-opt">
+              <input type="radio" name="cardSize" id="cs_5x5" value="5x5" checked>
+              <label for="cs_5x5">
+                <span class="size-label">5×5</span>
+                <span class="size-sub">Standard</span>
+              </label>
+            </div>
+            <div class="radio-opt">
+              <input type="radio" name="cardSize" id="cs_7x5" value="7x5">
+              <label for="cs_7x5">
+                <span class="size-label">7×5</span>
+                <span class="size-sub">Premium</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottle Size -->
+        <div class="cfg-field">
+          <label>Attar Bottle Size</label>
+          <select id="bottleSize" onchange="updateSummary()">
+            <option value="1ml">1ml — Teaser</option>
+            <option value="2ml" selected>2ml — Classic</option>
+            <option value="3ml">3ml — Generous</option>
+          </select>
+        </div>
+
+        <!-- Fragrance -->
+        <div class="cfg-field">
+          <label>Select Fragrance</label>
+          <select id="fragrance" onchange="updateSummary()">
+            <option value="Hurain">Hurain — Floral & Fresh</option>
+            <option value="Rouge">Rouge — Bold & Sensual</option>
+            <option value="Bin Sheikh">Bin Sheikh — Oud & Amber</option>
+            <option value="Shanaya">Shanaya — Sweet & Musky</option>
+            <option value="Oud">Oud — Deep & Woody</option>
+          </select>
+          <p class="hint">
+            <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+            Mixed fragrances available on request — mention in your message.
+          </p>
+        </div>
+
+        <!-- Quantity -->
+        <div class="cfg-field">
+          <label>Quantity</label>
+          <input type="number" id="qty" value="50" min="50" step="1" onchange="validateQty();updateSummary()" oninput="validateQty();updateSummary()">
+          <div class="moq-tag">
+            <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            Minimum Order: 50 Units
+          </div>
+          <p class="hint" id="qtyError" style="color:#c0392b;display:none">
+            <svg width="12" height="12" fill="none" stroke="#c0392b" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+            Minimum order quantity is 50 units.
+          </p>
+        </div>
+
+        <!-- Custom Message -->
+        <div class="cfg-field">
+          <label>Custom Message / Wish</label>
+          <textarea id="customMsg" rows="4" placeholder="e.g. &#34;With love and prayers on the auspicious occasion of our Nikah — Aisha & Omar&#34;&#10;&#10;Or share the theme, occasion, and any special requests..." oninput="updateSummary()"></textarea>
+          <p class="hint">
+            <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            Arabic calligraphy, custom verses &amp; occasion-specific designs available.
+          </p>
+        </div>
+
+        <!-- Occasion -->
+        <div class="cfg-field">
+          <label>Occasion</label>
+          <select id="occasion" onchange="updateSummary()">
+            <option value="Nikah">Nikah</option>
+            <option value="Walima">Walima</option>
+            <option value="Eid">Eid ul Fitr / Eid ul Adha</option>
+            <option value="Eid Milad">Eid Milad un Nabi ﷺ</option>
+            <option value="Wedding Anniversary">Wedding Anniversary</option>
+            <option value="Birthday">Birthday</option>
+            <option value="Corporate">Corporate Event</option>
+            <option value="Other">Other Celebration</option>
+          </select>
+        </div>
+
+        <!-- CTA Buttons -->
+        <div class="cta-row">
+          <button class="btn-atc" id="atcBtn" onclick="addGiftToCart()">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            Add to Cart
+          </button>
+          <button class="btn-wa" id="waCta" onclick="sendWhatsApp()">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            WhatsApp
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Summary Panel -->
+    <div class="cfg-summary">
+      <div class="summary-card">
+        <div class="summary-head">
+          <h4>Your Selection</h4>
+          <p>Estimated pricing — subject to final confirmation</p>
+        </div>
+        <div class="summary-body">
+          <div class="sum-line">
+            <span class="label">Card Size</span>
+            <span class="val" id="sumCardSize">5×5 Standard</span>
+          </div>
+          <div class="sum-line">
+            <span class="label">Bottle Size</span>
+            <span class="val" id="sumBottle">2ml Classic</span>
+          </div>
+          <div class="sum-line">
+            <span class="label">Fragrance</span>
+            <span class="val" id="sumFragrance">Hurain</span>
+          </div>
+          <div class="sum-line">
+            <span class="label">Quantity</span>
+            <span class="val" id="sumQty">50 units</span>
+          </div>
+          <div class="sum-divider"></div>
+          <div class="sum-line highlight">
+            <span class="label">Per Unit (Est.)</span>
+            <span class="val" id="sumPerUnit">—</span>
+          </div>
+        </div>
+        <div class="sum-total-row">
+          <span class="sum-total-label">Est. Total</span>
+          <span class="sum-total-val" id="sumTotal">—</span>
+        </div>
+        <div class="sum-note">
+          ✦ Final pricing confirmed on WhatsApp after review.<br>
+          ✦ Bulk discount available above 200 units.<br>
+          ✦ Delivery: 7–10 working days after confirmation.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROCESS ═══ -->
+<!-- ═══ THE ULLEMAAA PROMISE ═══ -->
+<section class="gift-combined">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin-bottom:56px">
+      <span class="eyebrow" style="color:#c9a84c">The ULLEMAAA Promise</span>
+      <h2 class="combined-h2">Crafted With Purpose, Delivered With Care</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="combined-grid">
+
+      <div class="cmb-why reveal">
+        <div class="cmb-ico">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M12 2l3 7h7l-6 4 2 7-6-4-6 4 2-7-6-4h7z"/></svg>
+        </div>
+        <h4 style="color:#f7f8f0 !important;-webkit-text-fill-color:#f7f8f0 !important">Pure Attar Oils</h4>
+        <p>100% alcohol-free concentrated attars — long-lasting, skin-friendly and authentically Arabian. A fragrance that lingers for hours.</p>
+      </div>
+
+      <div class="cmb-step reveal">
+        <div class="step-no">01</div>
+        <div class="cmb-step-line"></div>
+        <h4 style="color:#f7f8f0 !important;-webkit-text-fill-color:#f7f8f0 !important">Configure</h4>
+        <p>Choose your card size, bottle size, fragrance and enter your custom message in our form above.</p>
+      </div>
+
+      <div class="cmb-why reveal">
+        <div class="cmb-ico">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
+        </div>
+        <h4 style="color:#f7f8f0 !important;-webkit-text-fill-color:#f7f8f0 !important">Personalised Cards</h4>
+        <p>Your message, your occasion. Every card is intimate and luxurious — a keepsake your guests will treasure forever.</p>
+      </div>
+
+      <div class="cmb-step reveal">
+        <div class="step-no">02</div>
+        <div class="cmb-step-line"></div>
+        <h4 style="color:#f7f8f0 !important;-webkit-text-fill-color:#f7f8f0 !important">Enquire &amp; Confirm</h4>
+        <p>We review your order on WhatsApp, share a design preview and confirm final pricing with you personally.</p>
+      </div>
+
+      <div class="cmb-why reveal">
+        <div class="cmb-ico">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <h4 style="color:#f7f8f0 !important;-webkit-text-fill-color:#f7f8f0 !important">Crafted with Love</h4>
+        <p>Each order is personally handled — from fragrance blending to card design — every detail exceeds your vision.</p>
+      </div>
+
+      <div class="cmb-step reveal">
+        <div class="step-no">03</div>
+        <div class="cmb-step-line"></div>
+        <h4 style="color:#f7f8f0 !important;-webkit-text-fill-color:#f7f8f0 !important">Delivered to You</h4>
+        <p>Your bespoke gift set is handcrafted and delivered pan-India within 7–10 working days after confirmation.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="fgrid">
+    <div class="fcol">
+      <div class="flogo"><img loading="lazy" decoding="async" src="logo-base.webp" alt="ULLEMAAA™" onerror="this.src='logo.webp'"><b>ULLEMAAA™</b></div>
+      <p>Premium alcohol-free attars & perfumes, crafted in the tradition of Arabian perfumery for the modern world.</p>
+      <p style="margin-top:12px" data-contact="footer-phone-email">+91 94578 44815<br>ullemaaa@gmail.com</p>
+      <div class="social">
+        <a data-contact="footer-ig" href="https://www.instagram.com/ullemaaa/" target="_blank" rel="noopener noreferrer"><svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="13" height="13" rx="4"/><circle cx="8.5" cy="8.5" r="3"/><circle cx="12" cy="5" r=".6" fill="currentColor"/></svg></a>
+        <a data-contact="footer-wa" href="https://chat.whatsapp.com/FolH5C5T8yfDwsKgUMmbLT" target="_blank" rel="noopener noreferrer"><svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 15.5 3.6 12a6.5 6.5 0 1 1 2.4 2.4z"/></svg></a>
+      </div>
+    </div>
+    <div class="fcol"><h4>Shop</h4><ul><li><a href="shop.html?cat=Attar">Attar</a></li><li><a href="shop.html?cat=Perfume Spray">Perfume Spray</a></li><li><a href="shop.html?cat=Combo Sets">Combo Sets</a></li><li><a href="custom-gifting.html">Custom Gifting</a></li></ul></div>
+    <div class="fcol"><h4>Customer Care</h4><ul><li><a href="contact.html">Contact Us</a></li><li><a href="policies.html#shipping">Shipping Policy</a></li><li><a href="policies.html#refund">Return & Refund</a></li><li><a href="track.html">Track Order</a></li></ul></div>
+    <div class="fcol"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="policies.html#privacy">Privacy Policy</a></li><li><a href="policies.html#terms">Terms & Conditions</a></li><li><a href="account.html">My Account</a></li></ul></div>
+  </div>
+  <div class="fbar"><span>© 2026 ULLEMAAA™. All rights reserved.</span><div class="pay"><span>UPI</span><span>VISA</span><span>Mastercard</span><span>RuPay</span><span>COD</span></div></div>
+</footer>
+
+
+<!-- ═══ VIDEO MODAL ═══ -->
+<div class="vid-modal" id="vidModal" onclick="if(event.target===this)closeVidModal()">
+  <div class="vid-modal-inner">
+    <button class="vm-close" onclick="closeVidModal()">×</button>
+    <video id="vmVideo" controls playsinline style="display:none"></video>
+    <a id="vmInstaBtn" class="vm-insta-btn" href="" target="_blank" rel="noopener noreferrer">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      View on Instagram
+    </a>
+  </div>
+</div>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/919457844815" target="_blank" rel="noopener noreferrer"
+  style="position:fixed;bottom:24px;right:24px;z-index:200;width:58px;height:58px;background:linear-gradient(135deg,#25d366,#128c7e);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(37,211,102,.4);transition:.3s;text-decoration:none"
+  id="floatWA"
+  onmouseover="this.style.transform='scale(1.1)';this.style.boxShadow='0 14px 32px rgba(37,211,102,.5)'"
+  onmouseout="this.style.transform='';this.style.boxShadow='0 8px 24px rgba(37,211,102,.4)'"
+  aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+</a>
+</main><!-- end main -->
+
+<!-- Lightbox removed — video gallery used instead -->
+
+<!-- ═══ OVERLAY / CART DRAWER / MOBILE NAV ═══ -->
+<div id="overlay" class="overlay" onclick="closeDrawers()"></div>
+<aside class="drawer" id="cartDrawer">
+  <div id="cartDrawerHeader" data-cart-header style="background-color:#363d16;background-image:url('banners/Your-Cart.webp');background-size:cover;background-position:center;padding:18px 20px 16px;border-radius:0;display:flex;justify-content:space-between;align-items:center;flex-shrink:0;position:relative">
+    <div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(26,30,21,.7),rgba(74,83,32,.5));border-radius:0;pointer-events:none"></div>
+    <div style="position:relative;z-index:2">
+      <div style="font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:rgba(167,184,90,.9);margin-bottom:4px">ULLEMAAA</div>
+      <h3 style="color:#fff;margin:0;font-family:var(--display);font-size:22px;font-weight:600;line-height:1;text-shadow:0 1px 4px rgba(0,0,0,.4)">Your Cart</h3>
+    </div>
+    <button onclick="closeDrawers()" style="color:#fff;background:rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.25);border-radius:50%;width:30px;height:30px;font-size:18px;cursor:pointer;display:grid;place-items:center;line-height:1;flex-shrink:0;position:relative;z-index:2">×</button>
+  </div>
+  <div class="dbody" id="cartBody"></div>
+  <div class="dfoot" id="cartFoot"></div>
+</aside>
+<aside class="drawer left mnav" id="mnav">
+  <div class="dhead"><h3>Menu</h3><button class="dclose" onclick="closeDrawers()" aria-label="Close menu">×</button></div>
+  <div class="dbody">
+    <a href="shop.html?cat=Attar">Attar</a><a href="shop.html?cat=Perfume Spray">Perfume Spray</a>
+    <a href="shop.html?cat=Combo Sets">Combo Sets</a><a href="shop.html?cat=Bakhoor">Bakhoor</a>
+    <a href="custom-gifting.html" style="color:var(--gold)">✦ Custom Gifting</a>
+    <a href="about.html">About Us</a><a href="contact.html">Contact</a>
+    <a href="account.html">My Account</a><a href="wishlist.html">Wishlist</a><a href="track.html">Track Order</a>
+  </div>
+</aside>
+<div class="searchwrap" id="searchwrap">
+  <button class="sclose" onclick="closeSearch()">×</button>
+  <div class="sinner">
+    <input id="searchInput" type="text" placeholder="Search fragrances…" autocomplete="off">
+    <div id="sresults"></div>
+  </div>
+</div>
+<div id="toast" class="toast"></div>
+
+<!-- ═══ SCRIPTS ═══ -->
+<script src="site-config.js"></script>
+<script src="products.js"></script>
+<script src="app.js"></script>
+<script>
+(function(){
+  function loadFB(){var s=document.createElement('script');s.src='firebase.js';document.head.appendChild(s);}
+  window.addEventListener('load',function(){setTimeout(loadFB,300);});
+})();
+</script>
+
+<script>
+/* ═══════════════════════════════════════════════
+   CUSTOM GIFTING SUITE — Frontend Logic
+   ═══════════════════════════════════════════════ */
+
+var WA_NUMBER = '919457844815';
+/* Keep WA_NUMBER in sync with Admin → Contact / Social settings */
+window.addEventListener('siteConfigLoaded', function () {
+  var ct = window.SITE_CONFIG && window.SITE_CONFIG.contact;
+  if (ct && ct.whatsapp) WA_NUMBER = '91' + ct.whatsapp.replace(/\D/g, '');
+  var fw = document.getElementById('floatWA');
+  if (fw) fw.href = 'https://wa.me/' + WA_NUMBER;
+});
+var giftCfg = {
+  videos: [],
+  prices:{ cardBase5x5:150, cardBase7x5:200, addon1ml:60, addon2ml:100, addon3ml:140, addon6ml:260 },
+  moq:50,
+  gallery:[],
+  hero:{}
+};
+
+/* ── Load config from Firebase ── */
+(function loadGiftingConfig(){
+  var _attempts = 0;
+  function getFireDB(){
+    // Try global db from firebase.js first
+    if(window.db && typeof window.db.collection === 'function') return window.db;
+    // Fallback: get from firebase apps
+    if(window.firebase && window.firebase.apps && window.firebase.apps.length){
+      try{ return window.firebase.apps[0].firestore(); }catch(e){}
+    }
+    return null;
+  }
+  function waitForFire(){
+    _attempts++;
+    var db = getFireDB();
+    if(db){
+      // onSnapshot = real-time sync from admin changes
+      db.collection('giftingConfig').doc('main')
+        .onSnapshot(function(doc){
+          if(doc.exists){
+            var d = doc.data();
+            if(d.prices)    giftCfg.prices = Object.assign({}, giftCfg.prices, d.prices);
+            // Dynamic bottle sizes from admin
+            if(d.bottleSizes && d.bottleSizes.length) updateBottleDropdown(d.bottleSizes);
+            if(d.moq)       giftCfg.moq    = d.moq;
+            if(d.hero)      giftCfg.hero   = d.hero;
+            if(d.videos)    giftCfg.videos = d.videos;
+            applyHeroText();
+            renderGiftCardsGallery();
+            updateSummary();
+            if(d.packages && d.packages.length) applyGiftPackages(d.packages);
+            // Only update if admin has saved 2+ valid fragrances
+            if(d.fragrances && d.fragrances.length >= 2) updateFragranceDropdown(d.fragrances);
+          } else {
+            renderGiftCardsGallery(); // show empty state
+          }
+        }, function(err){
+          console.warn('Gifting onSnapshot error:', err);
+          renderGiftCardsGallery();
+        });
+    } else if(_attempts < 20) {
+      setTimeout(waitForFire, 400); // retry up to 8 seconds
+    } else {
+      renderGiftCardsGallery(); // give up — show empty state
+    }
+  }
+  // Start after DOM + scripts loaded
+  if(document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', function(){ setTimeout(waitForFire, 600); });
+  } else {
+    setTimeout(waitForFire, 600);
+  }
+})();
+
+/* ── Apply hero text ── */
+function applyHeroText(){
+  var h = giftCfg.hero;
+  if(h.eyebrow) document.getElementById('giftEyebrow').textContent = h.eyebrow;
+  if(h.title) document.getElementById('giftTitle').innerHTML = h.title;
+  if(h.subtitle) document.getElementById('giftSubtitle').textContent = h.subtitle;
+}
+
+/* ── Render video gallery (from Admin → Gifting Suite → Video Gallery) ── */
+function renderGiftCardsGallery(){
+  var wrap = document.getElementById('videoGalleryGrid');
+  if(!wrap) return;
+  var videos = giftCfg.videos || [];
+  window._reelVideos = videos;
+  if(!videos.length){
+    wrap.innerHTML = '<div class="reel-empty">' +
+      '<svg width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24" style="opacity:.3;display:block;margin:0 auto 14px"><rect x="2" y="6" width="20" height="14" rx="2"/><polygon points="10 9 16 12 10 15"/></svg>' +
+      'Gift card showcase coming soon</div>';
+    return;
+  }
+  wrap.innerHTML = '<div class="reel-wrap" id="reelStrip">' +
+    videos.map(function(v,i){
+      var yt = parseYT(v.url);
+      var thumb = yt ? 'https://img.youtube.com/vi/'+yt+'/mqdefault.jpg' : (v.poster||'');
+      var preview = yt
+        ? '<img src="'+thumb+'" alt="'+(v.caption||'')+'" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block">'
+        : '<video src="'+v.url+'"'+(v.poster?' poster="'+v.poster+'"':'')+' autoplay muted loop playsinline preload="metadata" style="width:100%;height:100%;object-fit:cover;display:block"></video>';
+      return '<div class="reel-card" onclick="openVidModal('+i+')">' +
+        preview +
+        '<div class="reel-overlay"></div>' +
+        '<div class="reel-play"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><polygon points="6 4 20 12 6 20"/></svg></div>' +
+        (v.instagramUrl ? '<div class="reel-insta-badge">📷 Reel</div>' : '') +
+        (v.caption ? '<div class="reel-cap">'+v.caption+'</div>' : '') +
+      '</div>';
+    }).join('') + '</div>';
+}
+
+/* ── Video Modal ── */
+function openVidModal(idx){
+  var v = (window._reelVideos || [])[idx];
+  if(!v) return;
+  // NOTE: Video plays directly on the website (no Instagram redirect).
+  // The Instagram link is shown only as an optional button inside the modal.
+  var modal  = document.getElementById('vidModal');
+  var vmVid  = document.getElementById('vmVideo');
+  var vmInsta = document.getElementById('vmInstaBtn');
+  if(!modal || !vmVid) return;
+  var yt = parseYT(v.url);
+  if(yt){
+    // YouTube — swap video for iframe
+    vmVid.style.display = 'none';
+    var existing = document.getElementById('vmYTFrame');
+    if(existing) existing.remove();
+    var fr = document.createElement('iframe');
+    fr.id = 'vmYTFrame';
+    fr.src = 'https://www.youtube.com/embed/'+yt+'?autoplay=1&rel=0';
+    fr.setAttribute('allowfullscreen','');
+    fr.setAttribute('allow','autoplay');
+    fr.style.cssText = 'width:100%;height:75vh;border-radius:18px;border:none;background:#000';
+    vmVid.parentNode.insertBefore(fr, vmVid);
+  } else {
+    vmVid.style.display = 'block';
+    var existing = document.getElementById('vmYTFrame');
+    if(existing) existing.remove();
+    vmVid.src = v.url;
+    vmVid.muted = false;
+    vmVid.load();
+    vmVid.play().catch(function(){ vmVid.muted=true; vmVid.play(); });
+  }
+  if(vmInsta){
+    if(v.instagramUrl){
+      vmInsta.href = v.instagramUrl;
+      vmInsta.style.display = 'inline-flex';
+    } else {
+      vmInsta.style.display = 'none';
+    }
+  }
+  modal.classList.add('open');
+  document.documentElement.classList.add('no-scroll');
+}
+
+function closeVidModal(){
+  var modal = document.getElementById('vidModal');
+  var vmVid = document.getElementById('vmVideo');
+  var fr    = document.getElementById('vmYTFrame');
+  if(modal) modal.classList.remove('open');
+  if(vmVid){ vmVid.pause(); vmVid.src=''; }
+  if(fr) fr.remove();
+  document.documentElement.classList.remove('no-scroll');
+}
+
+
+/* ── Update bottle size dropdown from Firebase ── */
+function updateBottleDropdown(sizes){
+  var sel = document.getElementById('bottleSize');
+  if(!sel || !sizes || !sizes.length) return;
+  var cur = sel.value;
+  sel.innerHTML = sizes.map(function(b){
+    return '<option value="'+(b.ml||'')+'"'+(b.ml===cur?' selected':'')+'>'+
+      (b.ml||'?')+' — '+(b.label||b.ml||'')+'</option>';
+  }).join('');
+  updateSummary();
+}
+
+/* ── Override calcPerUnit for dynamic sizes ── */
+function calcPerUnit(){
+  var p = giftCfg.prices || {};
+  var bs = getBottleSize();
+  // Try direct key first e.g. addon2ml, then try stripping 'ml'
+  var key = 'addon' + bs;
+  return p[key] || p['addon'+bs.replace('ml','')] || 0;
+}
+function parseYT(url){
+  if(!url) return null;
+  var m = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([a-zA-Z0-9_-]{11})/);
+  return m ? m[1] : null;
+}
+
+/* ── Update fragrance dropdown from Firebase ── */
+function updateFragranceDropdown(frags){
+  var sel = document.getElementById('fragrance');
+  if(!sel || !frags || !frags.length) return;
+  var cur = sel.value;
+  sel.innerHTML = frags.map(function(f){
+    return '<option value="'+f+'"'+(f===cur?' selected':'')+'>'+f+'</option>';
+  }).join('');
+  // If previous selection still valid, keep it; else select first
+  if(!frags.includes(cur)) sel.value = frags[0];
+  updateSummary();
+}
+
+/* ── Summary & price calculator ── */
+function getCardSize(){ return document.querySelector('input[name="cardSize"]:checked')?.value || '5x5'; }
+function getBottleSize(){ return document.getElementById('bottleSize')?.value || '2ml'; }
+function getQty(){ return Math.max(giftCfg.moq || 50, parseInt(document.getElementById('qty')?.value)||50); }
+
+function calcPerUnit(){
+  var p = giftCfg.prices || {};
+  var bottleKey = 'addon' + getBottleSize();
+  // Price is based on attar bottle ML size only
+  return (p[bottleKey] || p.addon2ml || 100);
+}
+
+function updateSummary(){
+  var cs = getCardSize(), bs = getBottleSize();
+  var fragEl = document.getElementById('fragrance');
+  var frag = fragEl ? fragEl.options[fragEl.selectedIndex]?.text : '';
+  var qty = getQty();
+  var perUnit = calcPerUnit();
+  var total = perUnit * qty;
+
+  var csLabels = {'5x5':'5×5 Standard','7x5':'7×5 Premium'};
+  var bsLabels = {'1ml':'1ml Teaser','2ml':'2ml Classic','3ml':'3ml Generous','6ml':'6ml Luxe'};
+
+  setText('sumCardSize', csLabels[cs] || cs);
+  setText('sumBottle', bsLabels[bs] || bs);
+  setText('sumFragrance', frag || document.getElementById('fragrance')?.value || '');
+  setText('sumQty', qty + ' units');
+  setText('sumPerUnit', '₹' + perUnit.toLocaleString('en-IN'));
+  setText('sumTotal', '₹' + total.toLocaleString('en-IN'));
+}
+
+/* ── Package selection → scroll to configurator + prefill ── */
+var PKG_DEFAULTS = [
+  {name:'5×5 Card + 1ml Attar', cardSize:'5x5', bottleSize:'1ml', for:'Nikah & Walima favours', priceLabel:'₹60/unit'},
+  {name:'7×5 Card + 2ml Attar', cardSize:'7x5', bottleSize:'2ml', for:'Wedding, Eid & Corporate', priceLabel:'₹100/unit'},
+  {name:'7×5 Card + 3ml Attar', cardSize:'7x5', bottleSize:'3ml', for:'High-end events & Corporate', priceLabel:'₹140/unit'}
+];
+
+function selectPackage(idx){
+  var pkg = (window._giftPackages && window._giftPackages[idx]) || PKG_DEFAULTS[idx];
+  if (!pkg) return;
+  var radio = document.querySelector('input[name="cardSize"][value="' + (pkg.cardSize||'5x5') + '"]');
+  if (radio) { radio.checked = true; }
+  var bsSel = document.getElementById('bottleSize');
+  if (bsSel && pkg.bottleSize) bsSel.value = pkg.bottleSize;
+  updateSummary();
+  var conf = document.getElementById('configurator');
+  if (conf) conf.scrollIntoView({behavior:'smooth', block:'start'});
+}
+
+/* ── Update package cards from Firebase data ── */
+function applyGiftPackages(packages){
+  if (!packages || !packages.length) return;
+  window._giftPackages = packages;
+  packages.forEach(function(pkg, i){
+    var nameEl = document.getElementById('pkgName' + i);
+    var priceEl = document.getElementById('pkgPrice' + i);
+    var forEl = document.getElementById('pkgFor' + i);
+    var itemsEl = document.getElementById('pkgItems' + i);
+    if (nameEl && pkg.name) nameEl.textContent = pkg.name;
+    if (priceEl && pkg.priceLabel) priceEl.textContent = pkg.priceLabel;
+    if (forEl && pkg.for) forEl.textContent = 'Best for: ' + pkg.for;
+    if (itemsEl && pkg.items && pkg.items.length) {
+      itemsEl.innerHTML = pkg.items.map(function(it){
+        return '<div>✦ ' + it + '</div>';
+      }).join('');
+    }
+  });
+}
+
+function setText(id, val){ var el=document.getElementById(id); if(el) el.textContent=val; }
+
+function validateQty(){
+  var inp = document.getElementById('qty');
+  var err = document.getElementById('qtyError');
+  var moq = giftCfg.moq || 50;
+  if(!inp) return;
+  var v = parseInt(inp.value) || 0;
+  if(v < moq){
+    if(err) err.style.display='flex';
+    inp.style.borderColor='#c0392b';
+    inp.value = v < 1 ? moq : inp.value; // allow typing but show error
+  } else {
+    if(err) err.style.display='none';
+    inp.style.borderColor='';
+  }
+}
+
+/* ── Card size radio change ── */
+document.querySelectorAll('input[name="cardSize"]').forEach(function(r){
+  r.addEventListener('change', updateSummary);
+});
+
+
+/* ── Add Gift to Cart ── */
+/* NOTE: app.js addToCart(id,sizeIdx,qty) only works for PRODUCTS array items.
+   For custom gifts we write directly to cart via saveCart() / Store ── */
+function addGiftToCart(){
+  var cs     = getCardSize();
+  var bs     = getBottleSize();
+  var fragEl = document.getElementById('fragrance');
+  var frag   = fragEl && fragEl.options.length ? fragEl.options[fragEl.selectedIndex].text : (bs || 'Attar');
+  var qtyEl  = document.getElementById('qty');
+  var qty    = parseInt(qtyEl ? qtyEl.value : 0) || 0;
+  var msg    = (document.getElementById('customMsg') || {value:''}).value.trim();
+  var moq    = giftCfg.moq || 50;
+
+  if(qty < moq){ validateQty(); if(qtyEl) qtyEl.focus(); return; }
+
+  var perUnit = calcPerUnit();
+  var total   = perUnit * qty;
+  var fragName = frag.indexOf('—') > -1 ? frag.split('—')[0].trim() : frag;
+  var key     = 'gift|' + cs + '|' + bs;
+
+  var item = {
+    key:   key,
+    id:    'custom-gift',
+    name:  'Custom Gift Set — ' + fragName,
+    size:  cs + ' Card · ' + bs + ' · ' + qty + ' units',
+    price: total,
+    qty:   1,
+    img:   '/banners/customise-gift.webp',
+    liquid:false
+  };
+
+  try {
+    // Use site's getCart/saveCart which handle the Store abstraction
+    var cart = (typeof getCart === 'function') ? getCart() : JSON.parse(localStorage.getItem('ulle_cart') || '[]');
+    var ex = -1;
+    for(var i=0;i<cart.length;i++){ if(cart[i].key===key){ ex=i; break; } }
+    if(ex > -1) cart[ex] = item; else cart.push(item);
+
+    if(typeof saveCart === 'function'){
+      saveCart(cart); // saveCart calls updateBadges + Store.set internally
+    } else {
+      localStorage.setItem('ulle_cart', JSON.stringify(cart));
+      if(typeof updateBadges === 'function') updateBadges();
+    }
+
+    if(typeof renderCartDrawer === 'function') renderCartDrawer();
+    if(typeof openDrawer === 'function') openDrawer('cartDrawer');
+    if(typeof toast === 'function') toast('Custom Gift Set added to cart ❖');
+  } catch(err) {
+    console.error('addGiftToCart error:', err);
+    if(typeof toast === 'function') toast('Added! Open cart to checkout.');
+  }
+}
+
+/* ── WhatsApp redirect ── */
+function sendWhatsApp(){
+  var cs = getCardSize(), bs = getBottleSize();
+  var fragEl = document.getElementById('fragrance');
+  var frag = fragEl ? fragEl.options[fragEl.selectedIndex]?.text : '';
+  var qty = parseInt(document.getElementById('qty')?.value)||0;
+  var msg = document.getElementById('customMsg')?.value?.trim() || '';
+  var occasion = document.getElementById('occasion')?.value || '';
+  var moq = giftCfg.moq || 50;
+
+  // Validate qty
+  if(qty < moq){
+    validateQty();
+    document.getElementById('qty')?.focus();
+    return;
+  }
+
+  var perUnit = calcPerUnit();
+  var total = perUnit * qty;
+  var csLabel = cs==='7x5'?'7×5 (Premium)':'5×5 (Standard)';
+  var bsMap = {'1ml':'1ml — Teaser','2ml':'2ml — Classic','3ml':'3ml — Generous','6ml':'6ml — Luxe'};
+
+  var waMsg =
+    '🌹 *Custom Gifting Enquiry — ULLEMAAA*' +
+    '\n\n🎉 *Occasion: ' + occasion + '*' +
+    '\n\n📦 *Order Configuration:*' +
+    '\n• Card Size: ' + csLabel +
+    '\n• Bottle Size: ' + (bsMap[bs]||bs) +
+    '\n• Fragrance: ' + frag +
+    '\n• Quantity: ' + qty + ' units' +
+    (msg ? '\n\n💌 *Custom Message / Wish:*\n' + msg : '') +
+    '\n\n💰 *Estimated Price:*' +
+    '\n• Per Unit (est.): ₹' + perUnit.toLocaleString('en-IN') +
+    '\n• Total Estimate: ₹' + total.toLocaleString('en-IN') +
+    '\n\n_(Final price subject to confirmation. Delivery in 7–10 working days.)_' +
+    '\n\nThank you! 🤍';
+
+  var url = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(waMsg);
+  window.open(url, '_blank', 'noopener');
+}
+
+/* ── Reveal animations ── */
+(function(){
+  if(!'IntersectionObserver' in window) {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+})();
+
+// Initial summary render
+document.addEventListener('DOMContentLoaded', updateSummary);
+</script>
+
+<script>if('serviceWorker' in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});</script>
+</body>
+</html>

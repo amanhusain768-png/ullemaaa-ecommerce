@@ -1,0 +1,28 @@
+# ULLEMAAA — robots.txt
+# https://ullemaaa.in
+
+User-agent: *
+Allow: /
+Disallow: /ull-manage-x9k2.html
+Disallow: /admin/
+Disallow: /__MACOSX/
+Disallow: /*.bak
+Disallow: /fix-images.sh
+Disallow: /README.md
+Disallow: /google*.html
+
+# Sitemap
+Sitemap: https://ullemaaa.in/sitemap.xml
+
+# Crawl-delay for aggressive bots
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+User-agent: SemrushBot
+Crawl-delay: 10
+
+User-agent: MJ12bot
+Crawl-delay: 10
+
+User-agent: DotBot
+Disallow: /

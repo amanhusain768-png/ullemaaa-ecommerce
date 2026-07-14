@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3GRSVGVLNZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3GRSVGVLNZ');
+</script>
+<!-- Meta Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1044668734762269');
+  fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1044668734762269&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<meta charset="UTF-8">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>My Account | ULLEMAAA — Track Orders & Manage Profile</title>
+<meta name="description" content="Sign in to your ULLEMAAA account to track orders, view order history and manage your profile. New? Create an account in seconds.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="keywords" content="attar, itr, ittar, luxury attar india, alcohol free perfume, arabian fragrance, oud perfume, buy attar online, ullemaaa, khushboo, premium itr, buy itr online india">
+<meta name="author" content="ULLEMAAA">
+<meta name="theme-color" content="#4a5320">
+<link rel="canonical" href="https://ullemaaa.in/account.html">
+<link rel="icon" href="/logo.webp" type="image/webp">
+<link rel="apple-touch-icon" href="/logo.webp">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ULLEMAAA">
+<meta property="og:title" content="My Account | ULLEMAAA — Track Orders & Manage Profile">
+<meta property="og:description" content="Sign in to your ULLEMAAA account to track orders, view order history and manage your profile. New? Create an account in seconds.">
+<meta property="og:url" content="https://ullemaaa.in/account.html">
+<meta property="og:image" content="https://ullemaaa.in/banners/My-Account.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_IN">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@ullemaaa">
+<meta name="twitter:title" content="My Account | ULLEMAAA — Track Orders & Manage Profile">
+<meta name="twitter:description" content="Sign in to your ULLEMAAA account to track orders, view order history and manage your profile. New? Create an account in seconds.">
+<meta name="twitter:image" content="https://ullemaaa.in/banners/My-Account.webp">
+
+<!-- Preconnect -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://checkout.razorpay.com">
+<link rel="dns-prefetch" href="https://firestore.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="style.css">
+<style>
+.acc-wrap { max-width: 700px; margin: 0 auto; padding: 0 16px 60px; }
+
+/* Profile Card */
+.profile-card {
+  display: flex; align-items: center; gap: 20px;
+  padding: 28px;
+  background: linear-gradient(135deg, #4a5320 0%, #363d16 60%, #2a2f10 100%);
+  border-radius: 20px; margin-bottom: 28px; position: relative; overflow: hidden;
+}
+.profile-card::before {
+  content: ''; position: absolute; right: -30px; top: -30px;
+  width: 160px; height: 160px; border-radius: 50%;
+  background: rgba(255,255,255,.05); pointer-events: none;
+}
+.profile-avatar {
+  width: 68px; height: 68px; border-radius: 50%;
+  background: rgba(255,255,255,.15); border: 2px solid rgba(255,255,255,.3);
+  display: grid; place-items: center; flex-shrink: 0;
+}
+.profile-info { flex: 1; }
+.profile-info h2 { font-family: var(--display); font-size: 22px; color: #fff; margin: 0 0 4px; font-weight: 600; }
+.profile-info p { color: rgba(255,255,255,.7); font-size: 13px; margin: 0; }
+.logout-btn {
+  padding: 8px 18px; background: rgba(255,255,255,.15);
+  border: 1px solid rgba(255,255,255,.3); border-radius: 30px;
+  color: #fff; font-size: 12px; letter-spacing: .08em; text-transform: uppercase;
+  cursor: pointer; transition: background .2s; flex-shrink: 0;
+}
+.logout-btn:hover { background: rgba(255,255,255,.25); }
+
+/* Section title */
+.acc-section-title {
+  font-family: var(--display); font-size: 20px;
+  color: var(--maroon-deep); margin: 0 0 14px;
+  display: flex; align-items: center; gap: 10px;
+}
+.acc-section-title span {
+  background: var(--maroon); color: #fff;
+  font-size: 11px; padding: 2px 9px; border-radius: 20px;
+  font-family: var(--body); font-weight: 600; letter-spacing: .05em;
+}
+
+/* Order Card */
+.order-card {
+  border: 1px solid var(--line); border-radius: 16px;
+  padding: 18px 20px; margin-bottom: 12px;
+  background: #fff; transition: box-shadow .2s;
+}
+.order-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,.07); }
+.order-card-top {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  margin-bottom: 12px; flex-wrap: wrap; gap: 8px;
+}
+.order-date { font-size: 11px; color: var(--muted); margin-bottom: 3px; letter-spacing: .04em; text-transform: uppercase; }
+.order-id { font-weight: 700; color: var(--maroon-deep); font-size: 15px; letter-spacing: .02em; }
+.order-badge {
+  padding: 5px 13px; border-radius: 20px;
+  font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+}
+.order-items { font-size: 13px; color: var(--muted); margin-bottom: 14px; line-height: 1.6; }
+
+/* Mini progress bar inside card */
+.order-progress { display: flex; align-items: center; margin-bottom: 14px; }
+.order-progress-step { display: flex; flex-direction: column; align-items: center; flex: 1; position: relative; }
+.order-progress-step:not(:last-child)::after {
+  content: ''; position: absolute; top: 9px; left: 50%; width: 100%;
+  height: 2px; background: #e8e8e8; z-index: 0;
+}
+.order-progress-step.done:not(:last-child)::after,
+.order-progress-step.active:not(:last-child)::after { background: currentColor; }
+.ops-dot {
+  width: 18px; height: 18px; border-radius: 50%; z-index: 1;
+  display: grid; place-items: center; transition: all .3s; flex-shrink: 0;
+}
+.ops-dot.done, .ops-dot.active { }
+.ops-dot.pending { background: #e8e8e8; }
+.ops-label { font-size: 9px; font-weight: 600; letter-spacing: .03em; text-transform: uppercase; margin-top: 4px; }
+
+.order-card-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: 13px; border-top: 1px solid var(--line); gap: 10px;
+}
+.order-total { font-weight: 700; font-family: var(--display); font-size: 20px; color: var(--maroon-deep); }
+.track-chip {
+  display: flex; align-items: center; gap: 6px;
+  padding: 7px 14px; border-radius: 20px; font-size: 12px; font-weight: 600;
+  text-decoration: none; transition: all .2s; white-space: nowrap;
+}
+.track-chip.has-tracking {
+  background: #e8f1ff; color: #1a6fb5; border: 1px solid #b3d0f5;
+}
+.track-chip.wa-link {
+  background: transparent; color: var(--maroon); border: 1px solid var(--maroon);
+}
+.track-chip.wa-link:hover { background: var(--maroon); color: #fff; }
+
+/* Empty */
+.empty-orders {
+  text-align: center; padding: 40px 20px;
+  border: 1px dashed var(--line); border-radius: 16px; color: var(--muted);
+}
+
+/* Track section */
+.track-section {
+  background: #fff; border: 1px solid var(--line);
+  border-radius: 20px; padding: 24px 28px;
+}
+.track-section-header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.track-section-icon {
+  width: 40px; height: 40px; border-radius: 12px;
+  background: linear-gradient(135deg,#4a5320,#363d16);
+  display: grid; place-items: center; flex-shrink: 0;
+}
+.track-section-header h3 { font-family: var(--display); font-size: 19px; color: var(--maroon-deep); margin: 0 0 2px; }
+.track-section-header p { font-size: 12px; color: var(--muted); margin: 0; }
+.track-input-row { display: flex; gap: 0; border-radius: 10px; overflow: hidden; border: 1.5px solid var(--line); }
+.track-input-row:focus-within { border-color: var(--maroon); }
+.track-input-row input {
+  flex: 1; padding: 13px 16px; border: none; outline: none;
+  font-family: var(--body); font-size: 14px; background: #fff;
+  text-transform: uppercase; letter-spacing: .06em;
+}
+.track-input-row button {
+  padding: 13px 22px; background: var(--maroon); color: #fff;
+  border: none; font-size: 12px; letter-spacing: .1em;
+  text-transform: uppercase; cursor: pointer; font-weight: 600; transition: background .2s;
+}
+.track-input-row button:hover { background: var(--maroon-deep); }
+
+/* Track result */
+.track-result-box {
+  margin-top: 16px; border: 1px solid var(--line);
+  border-radius: 14px; padding: 20px; background: #fafafa;
+}
+.track-result-header {
+  display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px;
+}
+.track-result-id { font-weight: 700; color: var(--maroon-deep); font-size: 15px; }
+.track-steps { display: flex; margin-bottom: 10px; position: relative; }
+.track-steps::before {
+  content: ''; position: absolute; top: 14px; left: 14px; right: 14px;
+  height: 2px; background: #e8e8e8; z-index: 0;
+}
+.track-step { flex: 1; text-align: center; position: relative; z-index: 1; }
+.track-step-dot {
+  width: 28px; height: 28px; border-radius: 50%;
+  margin: 0 auto 6px; display: grid; place-items: center; transition: all .3s;
+}
+.track-step-dot.pending { background: #e8e8e8; }
+.track-step-label { font-size: 10px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+
+/* Auth forms */
+.auth-tabs {
+  display: flex; border: 1.5px solid var(--line);
+  border-radius: 12px; overflow: hidden; margin-bottom: 24px;
+}
+.auth-tab {
+  flex: 1; padding: 12px; border: none; background: transparent;
+  font-family: var(--body); font-size: 13px; letter-spacing: .06em;
+  text-transform: uppercase; cursor: pointer; transition: all .2s; color: var(--muted);
+}
+.auth-tab.active { background: var(--maroon); color: #fff; }
+.auth-box {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 20px; padding: 32px; max-width: 480px; margin: 0 auto;
+}
+
+@media(max-width:600px){
+  .profile-card { flex-wrap: wrap; gap: 14px; }
+  .logout-btn { width: 100%; text-align: center; }
+  .track-section { padding: 18px; }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://ullemaaa.in/#organization",
+      "name": "ULLEMAAA",
+      "alternateName": ["Ullemaaa", "ULLEMAAAA", "Ullema Attar"],
+      "url": "https://ullemaaa.in",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ullemaaa.in/logo.webp",
+        "width": 200,
+        "height": 200
+      },
+      "description": "Premium alcohol-free attar and Arabian fragrance brand from Bareilly, India. GST Registered (GSTIN: 09BQDPH3715F1Z3). Udyam MSME Registered (UDYAM-UP-15-0121799). Made in India.",
+      "foundingDate": "2024",
+      "taxID": "09BQDPH3715F1Z3",
+      "identifier": [
+        {"@type": "PropertyValue", "name": "GSTIN", "value": "09BQDPH3715F1Z3"},
+        {"@type": "PropertyValue", "name": "Udyam", "value": "UDYAM-UP-15-0121799"}
+      ],
+      "foundingLocation": "Bareilly, Uttar Pradesh, India",
+      "areaServed": "IN",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bareilly",
+        "addressRegion": "Uttar Pradesh",
+        "addressCountry": "IN"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+91-94578-44815",
+          "contactType": "customer service",
+          "availableLanguage": ["English", "Hindi", "Urdu"],
+          "areaServed": "IN"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/ullemaaa/",
+        "https://wa.me/919457844815"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "ULLEMAAA Attar Collection",
+        "itemListElement": [
+          {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Hurain Attar"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Bin Sheikh Attar"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Turkish Oud Attar"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Rouge Attar"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Purple Oud Attar"}}
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ullemaaa.in/#website",
+      "url": "https://ullemaaa.in",
+      "name": "ULLEMAAA",
+      "description": "Buy luxury alcohol-free attar, itr & Arabian perfume online in India",
+      "publisher": {"@id": "https://ullemaaa.in/#organization"},
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://ullemaaa.in/shop.html?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      },
+      "inLanguage": ["en-IN", "hi-IN"]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<main id="main-content" style="display:contents"><div class="announce"><div class="track"><span>✦ Flat 25% Off Sitewide</span><span>✦ Free Shipping Above ₹999</span><span>✦ Cash On Delivery Available</span><span>✦ 100% Authentic Attar</span><span>✦ Flat 25% Off Sitewide</span><span>✦ Free Shipping Above ₹999</span><span>✦ Cash On Delivery Available</span><span>✦ 100% Authentic Attar</span></div></div>
+<header id="hdr">
+  <div class="wrap topbar">
+    <div class="menu-left">
+      <button class="ic burger" aria-label="Menu" onclick="openDrawer('mnav')"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <button class="ic" title="Search" aria-label="Search fragrances" onclick="openSearch()"><svg width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="9" r="7"/><path d="m20 20-5-5"/></svg></button>
+    </div>
+    <a href="index.html" class="brand"><img src="logo.webp" alt="ULLEMAAA™"><span class="bt">ULLEMAAA<small>LUXURY ATTAR</small></span></a>
+    <div class="icons">
+      <a class="ic" href="account.html" title="My account" aria-label="Go to my account"><svg width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10.5" cy="6" r="4"/><path d="M2.5 20c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></a>
+      <a class="ic" href="wishlist.html" title="Wishlist" aria-label="View your wishlist"><svg width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10.5 18.5 3.4 11.7C1.6 9.9 1.6 7 3.4 5.2c1.8-1.8 4.7-1.8 6.5 0l.6.6.6-.6c1.8-1.8 4.7-1.8 6.5 0 1.8 1.8 1.8 4.7 0 6.5z"/></svg><span class="count" data-wish-count style="display:none">0</span></a>
+      <button class="ic" title="Cart" aria-label="View your shopping cart" onclick="renderCartDrawer();openDrawer('cartDrawer')"><svg width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5h2l2 12h10l2-9H6"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><span class="count" data-cart-count style="display:none">0</span></button>
+    </div>
+  </div>
+  <nav class="main"><ul><li><a href="shop.html?cat=Attar">Attar</a></li><li><a href="shop.html?cat=Perfume Spray">Perfume Spray <span class="tag">NEW</span></a></li><li><a href="shop.html?cat=Combo Sets">Combo Sets</a></li><li><a href="shop.html?cat=Bakhoor">Bakhoor</a></li><li><a href="custom-gifting.html">Custom Gifting</a></li><li><a href="about.html">About Us</a></li></ul></nav>
+</header>
+
+<section class="pbanner with-banner-img" style="background-image:linear-gradient(rgba(26,30,21,.4),rgba(26,30,21,.6)),url('banners/My-Account.webp');background-size:cover;background-position:center"><div class="grain"></div><div class="crumb"><a href="index.html">Home</a> / Account</div><h1>My Account</h1></section>
+
+<section class="sec" style="padding-top:40px">
+<div class="acc-wrap" id="accMain">
+  <div class="auth-box" id="authBox">
+    <div class="auth-tabs">
+      <button class="auth-tab active" id="tabLogin" onclick="showTab('login')">Sign In</button>
+      <button class="auth-tab" id="tabReg" onclick="showTab('reg')">Register</button>
+    </div>
+    <form id="loginForm" novalidate>
+      <div class="field"><label>Email <span class="req">*</span></label><input required type="email" name="email"><div class="err">Valid email required</div></div>
+      <div class="field"><label>Password <span class="req">*</span></label><input required type="password" name="pass"><div class="err">Required</div></div>
+      <button class="btn block" type="button" onclick="doLogin()"><span>Sign In</span></button>
+      <p style="text-align:center;margin-top:14px;font-size:13px;color:var(--muted)"><a href="#" onclick="showForgot();return false" style="color:var(--maroon)">Forgot password?</a></p>
+      <div id="forgotBox" style="display:none;margin-top:16px;padding:16px;background:var(--cream);border-radius:10px;border:1px solid var(--line)">
+        <p style="font-size:13px;color:var(--muted);margin-bottom:10px">Enter your registered email to receive a reset link.</p>
+        <div style="display:flex;gap:8px">
+          <input id="forgotEmail" type="email" placeholder="your@email.com" style="flex:1;padding:10px 14px;border:1px solid var(--line);border-radius:8px;font-family:var(--body);font-size:13px;outline:none">
+          <button type="button" onclick="doForgot()" id="forgotBtn" style="padding:10px 18px;background:var(--maroon);color:#fff;border:none;border-radius:8px;font-family:var(--body);font-size:13px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;font-weight:500">SEND</button>
+        </div>
+        <div id="forgotMsg" style="margin-top:10px;font-size:13px;display:none"></div>
+      </div>
+    </form>
+    <form id="regForm" novalidate style="display:none">
+      <div class="row2">
+        <div class="field"><label>First Name <span class="req">*</span></label><input required name="fn"><div class="err">Required</div></div>
+        <div class="field"><label>Last Name</label><input name="ln"></div>
+      </div>
+      <div class="field"><label>Email <span class="req">*</span></label><input required type="email" name="email"><div class="err">Valid email required</div></div>
+      <div class="field"><label>Phone <span class="req">*</span></label><input required data-phone name="phone"><div class="err">Valid 10-digit number</div></div>
+      <div class="field"><label>Password <span class="req">*</span></label><input required type="password" name="pass"><div class="err">Required</div></div>
+      <button class="btn block" type="button" onclick="doReg()"><span>Create Account</span></button>
+    </form>
+  </div>
+</div>
+</section>
+
+<footer>
+  <div class="fgrid">
+    <div class="fcol">
+      <div class="flogo"><img src="logo-base.webp" alt="ULLEMAAA™" onerror="this.src='logo.webp';this.classList.add('footer-white-logo')"><b>ULLEMAAA™</b></div>
+      <p>Premium alcohol-free attars & perfumes, crafted in the tradition of Arabian perfumery for the modern world.</p>
+      <p style="margin-top:12px" data-contact="footer-phone-email">+91 94578 44815<br>ullemaaa@gmail.com</p>
+      <div class="social">
+        <a data-contact="footer-ig" href="https://www.instagram.com/ullemaaa/" target="_blank" title="Instagram" rel="noopener noreferrer"><svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="13" height="13" rx="4"/><circle cx="8.5" cy="8.5" r="3"/><circle cx="12" cy="5" r="0.6" fill="currentColor"/></svg></a>
+        <a href="https://facebook.com/ullemaaa" target="_blank" rel="noopener noreferrer" title="Facebook"><svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M11 3H9a3 3 0 0 0-3 3v2H4v3h2v6h3v-6h2.5l.5-3H9V6a1 1 0 0 1 1-1h1z"/></svg></a>
+        <a data-contact="footer-wa" href="https://chat.whatsapp.com/FolH5C5T8yfDwsKgUMmbLT" target="_blank" title="WhatsApp" rel="noopener noreferrer"><svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 15.5 3.6 12a6.5 6.5 0 1 1 2.4 2.4z"/></svg></a>
+        <a href="https://youtube.com/@ullemaaa" target="_blank" rel="noopener noreferrer" title="YouTube"><svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="14" height="10" rx="3"/><path d="m7 7 4 2-4 2z" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+    <div class="fcol"><h4>Shop</h4><ul><li><a href="shop.html?cat=Attar">Attar</a></li><li><a href="shop.html?cat=Perfume Spray">Perfume Spray</a></li><li><a href="shop.html?cat=Combo Sets">Combo Sets</a></li><li><a href="shop.html?cat=Bakhoor">Bakhoor</a></li><li><a href="shop.html">All Products</a></li></ul></div>
+    <div class="fcol"><h4>Customer Care</h4><ul><li><a href="contact.html">Contact Us</a></li><li><a href="policies.html#shipping">Shipping Policy</a></li><li><a href="policies.html#refund">Return & Refund</a></li><li><a href="policies.html#faq">FAQs</a></li><li><a href="cart.html">Your Cart</a></li><li><a href="track.html">Track Order</a></li></ul></div>
+    <div class="fcol"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="policies.html#privacy">Privacy Policy</a></li><li><a href="policies.html#terms">Terms & Conditions</a></li><li><a href="account.html">My Account</a></li></ul></div>
+  </div>
+  <div class="fbar"><span>© 2026 ULLEMAAA™. All rights reserved.</span><div class="pay"><span>UPI</span><span>VISA</span><span>Mastercard</span><span>RuPay</span><span>COD</span></div></div>
+</footer>
+
+<div class="overlay" id="overlay" onclick="closeDrawers()"></div>
+<aside class="drawer" id="cartDrawer">
+  <div id="cartDrawerHeader" data-cart-header style="background-color:#363d16;background-image:url('banners/Your-Cart.webp');background-size:cover;background-position:center;padding:18px 20px 16px;border-radius:0;display:flex;justify-content:space-between;align-items:center;flex-shrink:0;position:relative">
+    <div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(26,30,21,.7),rgba(74,83,32,.5));border-radius:0;pointer-events:none"></div>
+    <div style="position:relative;z-index:2">
+      <div style="font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:rgba(167,184,90,.9);margin-bottom:4px">ULLEMAAA</div>
+      <h3 style="color:#fff;margin:0;font-family:var(--display);font-size:22px;font-weight:600;line-height:1;text-shadow:0 1px 4px rgba(0,0,0,.4)">Your Cart</h3>
+    </div>
+    <button onclick="closeDrawers()" style="color:#fff;background:rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.25);border-radius:50%;width:30px;height:30px;font-size:18px;cursor:pointer;display:grid;place-items:center;line-height:1;flex-shrink:0;position:relative;z-index:2">×</button>
+  </div>
+  <div class="dbody" id="cartBody"></div>
+  <div class="dfoot" id="cartFoot"></div>
+</aside>
+<aside class="drawer left mnav" id="mnav">
+  <div class="dhead"><h3>Menu</h3><button class="dclose" onclick="closeDrawers()" aria-label="Close menu">×</button></div>
+  <div class="dbody">
+    <a href="shop.html?cat=Attar">Attar</a>
+    <a href="shop.html?cat=Perfume Spray">Perfume Spray</a>
+    <a href="shop.html?cat=Combo Sets">Combo Sets</a>
+    <a href="shop.html?cat=Bakhoor">Bakhoor</a>
+    <a href="custom-gifting.html">Custom Gifting</a>
+    <a href="shop.html">All Products</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+    <a href="account.html">My Account</a>
+    <a href="wishlist.html">Wishlist</a>
+    <a href="track.html">Track Order</a>
+  </div>
+</aside>
+<div class="searchwrap" id="searchwrap">
+  <button class="sclose" onclick="closeSearch()">×</button>
+  <div class="sinner">
+    <input id="searchInput" type="text" placeholder="Search fragrances…" autocomplete="off">
+    <div class="sresults" id="sresults"></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="firebase.js"></script>
+<script>
+(function(){
+  const s = document.createElement('script');
+  s.src = 'https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js';
+  s.onload = () => { initAuth && initAuth(); };
+  document.head.appendChild(s);
+})();
+</script>
+<script src="products.js"></script>
+<script src="site-config.js"></script>
+<script src="app.js"></script>
+<script>
+/* ═══ FIREBASE AUTH ═══ */
+let _auth = null, _db = null;
+
+function initAuth(){
+  if(!window.firebase || !window.firebase.auth) return setTimeout(initAuth, 200);
+  try{
+    _auth = firebase.auth();
+    _db   = firebase.apps[0].firestore();
+    _auth.onAuthStateChanged(user => {
+      if(user) showDashboard(user);
+      else     showAuthForms();
+    });
+  }catch(e){ console.warn('Auth init error:', e); }
+}
+initAuth();
+
+/* ── Tabs ── */
+function showTab(t){
+  document.getElementById('loginForm').style.display = t==='login'?'block':'none';
+  document.getElementById('regForm').style.display   = t==='reg'?'block':'none';
+  document.getElementById('tabLogin').className = 'auth-tab'+(t==='login'?' active':'');
+  document.getElementById('tabReg').className   = 'auth-tab'+(t==='reg'?' active':'');
+}
+showTab('login');
+
+function showAuthForms(){
+  document.getElementById('authBox').style.display  = 'block';
+  document.getElementById('accMain').style.display  = 'block';
+}
+
+/* ── LOGIN ── */
+function doLogin(){
+  if(!_auth){ toast('Please wait...'); return; }
+  const f     = document.getElementById('loginForm');
+  const email = f.querySelector('[name=email]').value.trim();
+  const pass  = f.querySelector('[name=pass]').value;
+  const btn   = f.querySelector('button');
+  if(!email||!pass){ toast('Please fill all fields'); return; }
+  btn.querySelector('span').textContent = 'Signing in...';
+  btn.disabled = true;
+  _auth.signInWithEmailAndPassword(email, pass)
+    .then(cred => {
+      toast('Welcome back! ✦');
+      _db.collection('users').doc(cred.user.uid).get().then(doc => {
+        if(doc.exists) localStorage.setItem('ulle_user', JSON.stringify({...doc.data(), email}));
+      }).catch(()=>{});
+    })
+    .catch(err => {
+      btn.querySelector('span').textContent = 'Sign In';
+      btn.disabled = false;
+      const msgs = {
+        'auth/user-not-found':    'No account with this email.',
+        'auth/wrong-password':    'Wrong password.',
+        'auth/too-many-requests': 'Too many attempts. Try again later.',
+        'auth/invalid-email':     'Invalid email format.',
+        'auth/user-disabled':     'Account disabled. Contact support.'
+      };
+      toast(msgs[err.code] || 'Login failed. Check credentials.');
+    });
+}
+
+/* ── REGISTER ── */
+function doReg(){
+  if(!_auth){ toast('Please wait...'); return; }
+  const f     = document.getElementById('regForm');
+  const fname = f.querySelector('[name=fn]').value.trim();
+  const lname = f.querySelector('[name=ln]').value.trim();
+  const email = f.querySelector('[name=email]').value.trim();
+  const phone = f.querySelector('[name=phone]').value.trim();
+  const pass  = f.querySelector('[name=pass]').value;
+  const btn   = f.querySelector('button');
+  if(!fname||!email||!phone||!pass){ toast('Please fill all required fields'); return; }
+  if(pass.length < 6){ toast('Password must be at least 6 characters'); return; }
+  if(!/^\d{10}$/.test(phone)){ toast('Enter valid 10-digit phone number'); return; }
+  btn.querySelector('span').textContent = 'Creating...';
+  btn.disabled = true;
+  _auth.createUserWithEmailAndPassword(email, pass)
+    .then(cred => {
+      const uid = cred.user.uid;
+      const userData = { fname, lname, email, phone, uid, joinedAt: new Date().toISOString() };
+      return _db.collection('users').doc(uid).set(userData).then(() => {
+        localStorage.setItem('ulle_user', JSON.stringify(userData));
+        toast('Account created! Welcome ' + fname + ' ✦');
+      });
+    })
+    .catch(err => {
+      btn.querySelector('span').textContent = 'Create Account';
+      btn.disabled = false;
+      const msgs = {
+        'auth/email-already-in-use': 'Email already registered. Sign in instead.',
+        'auth/weak-password':        'Password too weak. Use 6+ characters.',
+        'auth/invalid-email':        'Invalid email format.'
+      };
+      toast(msgs[err.code] || 'Registration failed.');
+    });
+}
+
+/* ── FORGOT PASSWORD ── */
+function showForgot(){
+  const b = document.getElementById('forgotBox');
+  b.style.display = b.style.display==='none' ? 'block' : 'none';
+}
+function doForgot(){
+  if(!_auth){ toast('Please wait...'); return; }
+  const emailEl = document.getElementById('forgotEmail');
+  const msg     = document.getElementById('forgotMsg');
+  const btn     = document.getElementById('forgotBtn');
+  const email   = emailEl ? emailEl.value.trim() : '';
+  if(!email){ msg.style.display='block'; msg.style.color='#c0392b'; msg.textContent='Please enter your email'; return; }
+  btn.textContent = 'Sending...'; btn.disabled = true;
+  msg.style.display = 'none';
+  _auth.sendPasswordResetEmail(email)
+    .then(() => {
+      btn.textContent = 'Sent!'; btn.disabled = false;
+      msg.style.display = 'block'; msg.style.color = '#2d8a4e';
+      msg.innerHTML = '<b>Reset email sent!</b> Check your inbox & spam folder.';
+    })
+    .catch(err => {
+      btn.textContent = 'SEND'; btn.disabled = false;
+      msg.style.display = 'block'; msg.style.color = '#c0392b';
+      if(err.code === 'auth/user-not-found'){
+        msg.innerHTML = 'No account with this email. <a href="#" onclick="showTab(\'reg\');return false" style="color:var(--maroon)">Register here</a>';
+      } else {
+        msg.textContent = 'Error: ' + err.message;
+      }
+    });
+}
+
+/* ── DASHBOARD ── */
+function showDashboard(firebaseUser){
+  document.getElementById('authBox').style.display = 'none';
+  const localUser   = JSON.parse(localStorage.getItem('ulle_user') || '{}');
+  const displayName = localUser.fname || firebaseUser.displayName || firebaseUser.email.split('@')[0];
+  const email       = firebaseUser.email;
+  const allOrders   = JSON.parse(localStorage.getItem('ulle_orders')||'[]');
+  const myOrders    = allOrders.filter(o=>o.customer&&o.customer.email===email).reverse();
+
+  if(_db){
+    _db.collection('orders').where('customer.email','==',email).orderBy('createdAt','desc').get()
+      .then(snap => {
+        const fbOrders = snap.docs.map(d=>({...d.data(), firebaseId:d.id}));
+        const merged   = [...fbOrders];
+        myOrders.forEach(o=>{ if(!merged.find(m=>m.id===o.id)) merged.push(o); });
+        renderDashboard(firebaseUser, displayName, merged);
+      }).catch(()=> renderDashboard(firebaseUser, displayName, myOrders));
+  } else {
+    renderDashboard(firebaseUser, displayName, myOrders);
+  }
+}
+
+function miniProgress(status){
+  const steps  = ['Confirmed','Processing','Shipped','Delivered'];
+  const sIdx   = {confirmed:0, processing:1, shipped:2, delivered:3};
+  const sColor = {confirmed:'#4a5320', processing:'#d4a017', shipped:'#1a6fb5', delivered:'#2d8a4e'};
+  const active = sIdx[status||'confirmed'] ?? 0;
+  const color  = sColor[status||'confirmed'];
+
+  const lineStyle = `position:absolute;top:9px;left:50%;width:100%;height:2px;z-index:0;`;
+
+  return `<div class="order-progress">` + steps.map((s, i) => {
+    const done   = i < active;
+    const isAct  = i === active;
+    const dotBg  = (done||isAct) ? color : '#e8e8e8';
+    const lColor = (done||isAct) ? color : '#e8e8e8';
+    const icon   = done
+      ? `<svg width="10" height="10" fill="none" stroke="#fff" stroke-width="2.5"><path d="m1.5 5 2.5 2.5 4.5-4"/></svg>`
+      : isAct
+        ? `<div style="width:8px;height:8px;border-radius:50%;background:#fff"></div>`
+        : '';
+    const shadow = isAct ? `box-shadow:0 0 0 3px ${color}30;` : '';
+    const lineAfter = i < steps.length-1
+      ? `<div style="${lineStyle}background:${lColor}"></div>`
+      : '';
+    return `
+      <div class="order-progress-step" style="position:relative">
+        ${lineAfter}
+        <div class="ops-dot" style="background:${dotBg};${shadow}">${icon}</div>
+        <div class="ops-label" style="color:${(done||isAct)?color:'#bbb'}">${s}</div>
+      </div>`;
+  }).join('') + `</div>`;
+}
+
+function renderDashboard(user, displayName, myOrders){
+  const sColor = {confirmed:'#4a5320', processing:'#d4a017', shipped:'#1a6fb5', delivered:'#2d8a4e'};
+  const sLabel = {confirmed:'Confirmed', processing:'Processing', shipped:'Shipped', delivered:'Delivered ✓'};
+
+  const ordersHTML = myOrders.length
+    ? myOrders.map(o => {
+        const status = o.status || 'confirmed';
+        const color  = sColor[status];
+        const date   = new Date(o.date||o.createdAt||'').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+        const trackBtn = o.trackingNumber
+          ? `<span class="track-chip has-tracking">
+               <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="3" width="11" height="8" rx="2"/><path d="M8 3V2a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v1"/><circle cx="9.5" cy="9.5" r="0" fill="currentColor"/></svg>
+               ${o.trackingNumber}
+             </span>`
+          : `<a href="https://wa.me/${window.WHATSAPP||'919457844815'}?text=Hi+Ullemaaa!+Track+order+${o.id}" target="_blank" class="track-chip wa-link" rel="noopener noreferrer">
+               <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12.5 2.9 10A5.5 5.5 0 1 1 4.9 12z"/></svg>
+               Track on WhatsApp
+             </a>`;
+        return `
+          <div class="order-card">
+            <div class="order-card-top">
+              <div>
+                <div class="order-date">${date}</div>
+                <div class="order-id">${o.id}</div>
+              </div>
+              <span class="order-badge" style="background:${color}15;color:${color};border:1px solid ${color}30">${sLabel[status]}</span>
+            </div>
+            <div class="order-items">${(o.items||[]).map(i=>`${i.name} <span style="opacity:.55">(${i.size})</span> × ${i.qty}`).join(' &nbsp;·&nbsp; ')}</div>
+            ${miniProgress(status)}
+            <div class="order-card-bottom">
+              <div class="order-total">${inr(o.total)}</div>
+              ${trackBtn}
+            </div>
+          </div>`;
+      }).join('')
+    : `<div class="empty-orders">
+         <svg width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.2" viewBox="0 0 24 24"><path d="M3 5h2l2 12h10l2-9H6"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>
+         <p style="margin:0 0 14px">No orders yet</p>
+         <a href="shop.html" class="btn" style="display:inline-block"><span>Shop Now</span></a>
+       </div>`;
+
+  document.getElementById('accMain').innerHTML = `
+    <div class="profile-card">
+      <div class="profile-avatar">
+        <svg width="32" height="32" fill="none" stroke="#fff" stroke-width="1.5"><circle cx="16" cy="9" r="6"/><path d="M4 30c0-6.6 5.4-12 12-12s12 5.4 12 12"/></svg>
+      </div>
+      <div class="profile-info">
+        <h2>${displayName}</h2>
+        <p>${user.email}
+          ${user.emailVerified
+            ? '<span style="background:#e8f5e9;color:#2d8a4e;padding:2px 8px;border-radius:10px;font-size:10px;margin-left:8px;font-weight:600">Verified</span>'
+            : '<span style="background:#fff3e0;color:#e65100;padding:2px 8px;border-radius:10px;font-size:10px;margin-left:8px">Unverified</span>'}
+        </p>
+      </div>
+      <button class="logout-btn" onclick="doLogout()">Log Out</button>
+    </div>
+
+    <div style="margin-bottom:28px">
+      <h3 class="acc-section-title">
+        My Orders ${myOrders.length ? `<span>${myOrders.length}</span>` : ''}
+      </h3>
+      ${ordersHTML}
+    </div>
+
+    <div class="track-section">
+      <div class="track-section-header">
+        <div class="track-section-icon">
+          <svg width="20" height="20" fill="none" stroke="#fff" stroke-width="1.6"><rect x="2" y="5" width="16" height="12" rx="2"/><path d="M16 5l-4-3H8L4 5"/><path d="M2 10h16"/></svg>
+        </div>
+        <div>
+          <h3>Track an Order</h3>
+          <p>Enter your Order ID to see live status</p>
+        </div>
+      </div>
+      <div class="track-input-row">
+        <input id="trackInput" type="text" placeholder="e.g. ULE12345678" onkeydown="if(event.key==='Enter')trackOrder()">
+        <button onclick="trackOrder()">Track</button>
+      </div>
+      <div id="trackResult"></div>
+    </div>`;
+}
+
+/* ── TRACK ORDER ── */
+function trackOrder(){
+  const id  = (document.getElementById('trackInput').value||'').trim().toUpperCase();
+  const box = document.getElementById('trackResult');
+  if(!id){ box.innerHTML = ''; return; }
+
+  const steps  = ['Confirmed','Processing','Shipped','Delivered'];
+  const sIdx   = {confirmed:0, processing:1, shipped:2, delivered:3};
+  const sColor = {confirmed:'#4a5320', processing:'#d4a017', shipped:'#1a6fb5', delivered:'#2d8a4e'};
+
+  function renderTrack(order){
+    if(!order){
+      box.innerHTML = `
+        <div class="track-result-box" style="text-align:center;padding:24px">
+          <p style="color:var(--muted);margin:0 0 14px">No order found: <b>${id}</b></p>
+          <a href="https://wa.me/${window.WHATSAPP||'919457844815'}?text=Hi+Ullemaaa!+Track+order+${id}" target="_blank" class="track-chip wa-link" style="display:inline-flex;margin:0 auto" rel="noopener noreferrer">
+            <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12.5 2.9 10A5.5 5.5 0 1 1 4.9 12z"/></svg>
+            Contact on WhatsApp
+          </a>
+        </div>`;
+      return;
+    }
+    const status    = order.status || 'confirmed';
+    const activeIdx = sIdx[status] ?? 0;
+    const color     = sColor[status];
+
+    const stepsHTML = steps.map((s, i) => {
+      const done   = i < activeIdx;
+      const isAct  = i === activeIdx;
+      const dotBg  = (done||isAct) ? color : '#e8e8e8';
+      const shadow = isAct ? `box-shadow:0 0 0 4px ${color}25;` : '';
+      const icon   = done
+        ? `<svg width="12" height="12" fill="none" stroke="#fff" stroke-width="2.5"><path d="m2 6 3 3 5-5"/></svg>`
+        : isAct
+          ? `<div style="width:10px;height:10px;border-radius:50%;background:#fff"></div>`
+          : '';
+      return `
+        <div class="track-step">
+          <div class="track-step-dot" style="background:${dotBg};${shadow}">${icon}</div>
+          <div class="track-step-label" style="color:${(done||isAct)?color:'#bbb'}">${s}</div>
+        </div>`;
+    }).join('');
+
+    box.innerHTML = `
+      <div class="track-result-box">
+        <div class="track-result-header">
+          <span class="track-result-id">${order.id}</span>
+          <span class="order-badge" style="background:${color}15;color:${color};border:1px solid ${color}30">${steps[activeIdx]}</span>
+        </div>
+        <div class="track-steps">${stepsHTML}</div>
+        ${order.trackingNumber
+          ? `<div style="text-align:center;margin-top:12px">
+               <span class="track-chip has-tracking" style="display:inline-flex;margin:0 auto">📦 ${order.trackingNumber}</span>
+             </div>`
+          : `<p style="font-size:12px;text-align:center;color:var(--muted);margin:12px 0 0">
+               Need help? <a href="https://wa.me/${window.WHATSAPP||'919457844815'}?text=Hi+Ullemaaa!+Track+order+${order.id}" target="_blank" style="color:var(--maroon)" rel="noopener noreferrer">WhatsApp us</a>
+             </p>`}
+      </div>`;
+  }
+
+  const localOrders = JSON.parse(localStorage.getItem('ulle_orders')||'[]');
+  const localFound  = localOrders.find(o => o.id === id) || null;
+
+  if(_db){
+    _db.collection('orders').where('id','==',id).limit(1).get()
+      .then(snap => {
+        if(!snap.empty) renderTrack({...snap.docs[0].data(), firebaseId: snap.docs[0].id});
+        else            renderTrack(localFound);
+      })
+      .catch(() => renderTrack(localFound));
+  } else {
+    renderTrack(localFound);
+  }
+}
+
+function doLogout(){
+  if(_auth) _auth.signOut().then(()=>{
+    localStorage.removeItem('ulle_user');
+    toast('Logged out');
+    location.reload();
+  });
+}
+</script>
+
+<script>
+window.addEventListener('siteConfigLoaded', function(){
+  var cfg = window.SITE_CONFIG;
+  if(!cfg || !cfg.categoryBanners) return;
+  var cb = cfg.categoryBanners;
+  var hero = document.querySelector('.pbanner.with-banner-img');
+  if(hero){
+    var h1  = hero.querySelector('h1');
+    var map = {'My Account':'Account','Shopping Cart':'Shopping Cart','Checkout':'Checkout','Wishlist':'Wishlist','Contact Us':'Contact','Get In Touch':'Contact','Policies':'Policies','About Us':'About','Our Story':'About','All Products':'All Fragrances'};
+    var key = map[(h1?h1.textContent.trim():'')] || '';
+    var url = cb[key] || '';
+    if(url){
+      hero.style.backgroundImage = "linear-gradient(rgba(26,30,21,.4),rgba(26,30,21,.6)),url('"+url+"')";
+      hero.style.backgroundSize = 'cover';
+      hero.style.backgroundPosition = 'center';
+    }
+  }
+  var cartImg = cb['Cart Drawer'] || '';
+  if(cartImg){
+    document.querySelectorAll('[data-cart-header]').forEach(function(el){
+      el.style.backgroundImage = "url('"+cartImg+"')";
+      el.style.backgroundSize = 'cover';
+      el.style.backgroundPosition = 'center';
+    });
+  }
+});
+</script>
+</main>
+<script>if('serviceWorker' in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});</script>
+</body>
+</html>
